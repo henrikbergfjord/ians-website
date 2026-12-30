@@ -1,0 +1,46 @@
+# IANS.no • Arbeidsplan for 30 dager
+
+Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er arbeidsvinduer. Prioriter dokumenterte feil foran planlagt arbeid. Bruk avgrensede endringer som kan rulles tilbake enkeltvis.
+
+## Første leveranse • 30. desember 2026
+
+- [x] Lag egne WebP-varianter for jordkloden, servere, strømnett og KI-sikkerhet. Behold originalene.
+- [x] Test norsk og engelsk forside ved 390 × 844. Norsk bildeforbruk før rulling gikk fra 6,34 til 1,40 MB, engelsk endte på 1,62 MB. Målt som sum unike lokale bildefiler etter 900 ms, uten eksterne tjenester.
+- [x] Kontroller publiseringsliste, interne lenker, analysepolicy og testpakker.
+- [ ] Bekreft at siste produksjonsbygg er ferdig. Kontroller begge forsidene og at miniatyrene ser skarpe ut på mobil og stor skjerm før integrering.
+
+## 31. desember – 2. januar • Publisering
+
+- [ ] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
+- [ ] Legg til en gjenbrukbar skrivebeskyttet publiseringskontroll for offentlige sider. Test feil og riktig innhold uten å sende skjemaer.
+- [ ] Integrer og kontroller bildene i produksjon når køen er avklart.
+
+## 3.–7. januar • Mobil og ytelse
+
+- [ ] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
+- [ ] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
+- [ ] Reduser bildebruken på Om meg fra 12,49 MB mot 2 MB. Bruk små varianter der bilder vises små. Kontroller kvalitet.
+
+## 8.–14. januar • Tilgjengelighet og design
+
+- [ ] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
+- [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
+- [ ] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
+- [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
+
+## 15.–21. januar • Innhold og søk
+
+- [ ] Samle kildelenker, datoer og relaterte artikler i KI-serien. Bekreft kildene før innhold endres.
+- [ ] Oppdater nettstedskartet med bekreftede offentlige artikler. Behold noindex og eksisterende tilgangsvalg.
+- [ ] Kontroller språkbytte, brutte lenker, metadata og duplikate titler. Skill verktøy fra prosjekter.
+- [ ] Vurder de 36 adressene uten målt vei fra forsiden. Ikke eksponer tekniske eller interne sider.
+
+## 22.–29. januar • Utrulling og etterkontroll
+
+- [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
+- [ ] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
+- [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
+
+## Daglig arbeidsmåte
+
+Les status og fersk main først. Før logg på arbeidsgrenen med dato, berørte filer, utførte kontroller og status. Skill testet lokalt, integrert og bekreftet på nett. Hold igjen nye produksjonsbygg ved kø. Ikke overskriv parallelle endringer. Bruk alltid siste felles grunnlag. Ingen endringer i tilgang, innlogging, driftshemmeligheter eller utgifter. Ved blokkering velges neste uavhengige oppgave.

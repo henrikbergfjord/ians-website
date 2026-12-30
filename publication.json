@@ -1,6 +1,10 @@
 {
   "purpose": "Exact reviewed static publishing list. New pages/assets must be explicitly added. APIs are deployed separately from api/.",
   "files": [
+    "assets/responsive/home/servers-640.webp",
+    "assets/responsive/home/grid-400.webp",
+    "assets/responsive/home/security-400.webp",
+    "assets/responsive/home/earth-840.webp",
     "SameieNett.html",
     "academy.html",
     "academy/be-om-tilgang.html",
