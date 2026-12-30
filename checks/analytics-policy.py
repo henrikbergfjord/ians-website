@@ -41,6 +41,7 @@ INCLUDE = (
     "teknisk.html",
     "plattformen.html",
     "refleksjoner.html",
+    "ki-bryllup.html",
     "ki-uten-avknapp.html",
     "cybertrusler-2026-2030.html",
     "lokal-ki.html",
