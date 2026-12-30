@@ -41,6 +41,7 @@ INCLUDE = (
     "teknisk.html",
     "plattformen.html",
     "refleksjoner.html",
+    "copilot.html",
     "ki-agenter.html",
     "ki-smallville.html",
     "ki-project-sid.html",
