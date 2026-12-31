@@ -7,12 +7,14 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er 
 - [x] Lag egne WebP-varianter for jordkloden, servere, strømnett og KI-sikkerhet. Behold originalene.
 - [x] Test norsk og engelsk forside ved 390 × 844. Norsk bildeforbruk før rulling gikk fra 6,34 til 1,40 MB, engelsk endte på 1,62 MB. Målt som sum unike lokale bildefiler etter 900 ms, uten eksterne tjenester.
 - [x] Kontroller publiseringsliste, interne lenker, analysepolicy og testpakker.
-- [ ] Bekreft at siste produksjonsbygg er ferdig. Kontroller begge forsidene og at miniatyrene ser skarpe ut på mobil og stor skjerm før integrering.
+- [x] Bekreft at siste produksjonsbygg er ferdig. Kontroller begge forsidene og at miniatyrene ser skarpe ut på mobil og stor skjerm før integrering.
+
+31.12.2026 • Begge språk kontrollert visuelt i Chromium ved 390 × 844 og 1440 × 844. På main e3fc284 var black-bush #52854846479 vellykket og ambitious-flower #52854846408 feilet. Ingen endring i Azure. Før integrering besto python checks/check-live.py alle 18 kontroller på www (10 × 200 med overskrift, begge direktelenker, 8 × 401). Lokalt avvist feil overskrift, 404, manglende reportasjelenke og 200 på privat adresse. Bekreft bildeversjon etter utrulling.
 
 ## 31. desember – 2. januar • Publisering
 
 - [ ] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
-- [ ] Legg til en gjenbrukbar skrivebeskyttet publiseringskontroll for offentlige sider. Test feil og riktig innhold uten å sende skjemaer.
+- [x] Legg til en gjenbrukbar skrivebeskyttet publiseringskontroll for offentlige sider. Test feil og riktig innhold uten å sende skjemaer.
 - [ ] Integrer og kontroller bildene i produksjon når køen er avklart.
 
 ## 3.–7. januar • Mobil og ytelse
