@@ -1,6 +1,18 @@
 {
   "purpose": "Exact reviewed static publishing list. New pages/assets must be explicitly added. APIs are deployed separately from api/.",
   "files": [
+    "assets/responsive/about/analytics-224.webp",
+    "assets/responsive/about/reise-2004-serverrom-1120.webp",
+    "assets/responsive/about/reise-2004-serverrom-224.webp",
+    "assets/responsive/about/reise-2005-virtualisering-1120.webp",
+    "assets/responsive/about/reise-2005-virtualisering-224.webp",
+    "assets/responsive/about/reise-2006-infrastruktur-1120.webp",
+    "assets/responsive/about/reise-2011-2020-datasenter-sky-1120.webp",
+    "assets/responsive/about/reise-2011-2020-datasenter-sky-224.webp",
+    "assets/responsive/about/reise-2020-2026-hybrid-cloud-1120.webp",
+    "assets/responsive/about/reise-2020-2026-hybrid-cloud-224.webp",
+    "assets/responsive/about/reise-2026-azure-local-1120.webp",
+    "assets/responsive/about/reise-2026-energi-kraftnett-1120.webp",
     "assets/responsive/home/servers-640.webp",
     "assets/responsive/home/grid-400.webp",
     "assets/responsive/home/security-400.webp",
