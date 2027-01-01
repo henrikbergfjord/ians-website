@@ -77,7 +77,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Fjernet zoomsperre i Memory Grid, Block Grid, Moto Run, Neon Snake og Orbit Defender. Tillater tofingerzoom på spilleflaten. Block Grid ignorerer sekundær peker ved dragstart og har navngitt brettgruppe. Mørkere startknapp i Moto Run. Memory Grid har 16 faste posisjonsnavn, synlig tastaturfokus og statusfelt. Navnene røper ikke sekvensen.
 - Chromium med simulert tofingerbevegelse ved 390 × 844 ga skala 1 før og 5 etter på alle fem. Axe-reglene meta-viewport, button-name, aria-prohibited-attr og color-contrast gikk fra 23 til 0 utslag på mobil. Også null ved 1440 × 844 etter endringen. Testet start, dragstart og slipp i Block Grid, samt en komplett Memory Grid-runde med Enter, 40 poeng og nullstilling. Alle navn var uendret under visning og etter spill. Fysisk telefon og skjermleser ikke testet.
-- Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. Avventer publisering.
+- Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. PR #16 flettet til main 58ef705. Begge produksjonsbygg (#53211852879 og #53211852884) besto. På www var alle fem spillsider byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
 
 ## 15.–21. januar • Innhold og søk
 
