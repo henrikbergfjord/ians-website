@@ -65,7 +65,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Begge tabellene på alle sju språk i SameieNett har nå tastaturfokus, navn fra eksisterende lokal overskrift og synlig fokusmarkering i assets/sameienett.css. I tools/chess-arena og tools/quiz-studio er fire og seks faste felt koblet til synlige etiketter. Ingen endringer i databehandling eller skript.
 - Lokal Chromium ved 390 og 1440 × 844 på ni sider. Axe-reglene scrollable-region-focusable, label og select-name gikk fra 19 til 0 utslag på mobil og fra 5 til 0 på stor skjerm. Tab, Shift+Tab og fokusmarkering testet på alle 14 tabellområder på begge bredder. Pil høyre rullet 14 av 14 ved 390 px. Ingen trengte horisontal rulling ved 1440 px. Alle ti etikettkoblinger verifisert i DOM.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Ti filer samsvarte med lokal publiseringspakke. Øvrige skjemaer og dynamiske quizfelt gjenstår. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Ti filer samsvarte med lokal publiseringspakke. Øvrige skjemaer og dynamiske quizfelt gjenstår. PR #14 flettet til main 7260dfb. Begge produksjonsbygg (#53197410075 og #53197410078) besto. På www var ni sider og stilarket med og uten versjonsparameter byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
 
 ## 15.–21. januar • Innhold og søk
 
