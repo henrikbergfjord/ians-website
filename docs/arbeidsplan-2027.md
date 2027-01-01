@@ -13,9 +13,14 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er 
 
 ## 31. desember – 2. januar • Publisering
 
-- [ ] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
+- [x] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
 - [x] Legg til en gjenbrukbar skrivebeskyttet publiseringskontroll for offentlige sider. Test feil og riktig innhold uten å sende skjemaer.
-- [ ] Integrer og kontroller bildene i produksjon når køen er avklart.
+- [x] Integrer og kontroller bildene i produksjon når køen er avklart.
+
+01.01.2027 • main og arbeidsgrenen var på 81c20f9. Begge forsidene på www ga samme Git-blob som index.html og en/index.html. De fire WebP-filene fra 0c028ab er integrert og levert byte for byte med riktig MIME-type. Dette identifiserer innholdet, ikke hvilken Azure-instans som betjener domenet.
+
+- Utvidet checks/check-live.py fra 18 til 22 GET-kontroller. Begge språk må referere til alle fire bildene. 22/22 besto på www, inkludert ti offentlige sider med forventet H1, begge direktelenker og åtte beskyttede adresser med 401. 30 lokale sjekker besto, også for fjernede referanser, avkortede, forlengede og endrede filer og feil MIME-type.
+- Begge Azure-jobbene bruker dist-public og api ved push til main og ved pull requests mot main. ambitious-flower kjører også analysepolicy. Bekreftet black-bush #52854846479 fullført med suksess og ambitious-flower #52854846408 feilet i Build And Deploy. Ingen kjøringer returnert for 81c20f9. Åpent punkt er å bekrefte domenekoblingen og siste jobb-ID ved neste ordinære utrulling. Ingen endring i driftsoppsett.
 
 ## 3.–7. januar • Mobil og ytelse
 
