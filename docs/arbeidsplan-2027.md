@@ -65,7 +65,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Begge tabellene på alle sju språk i SameieNett har nå tastaturfokus, navn fra eksisterende lokal overskrift og synlig fokusmarkering i assets/sameienett.css. I tools/chess-arena og tools/quiz-studio er fire og seks faste felt koblet til synlige etiketter. Ingen endringer i databehandling eller skript.
 - Lokal Chromium ved 390 og 1440 × 844 på ni sider. Axe-reglene scrollable-region-focusable, label og select-name gikk fra 19 til 0 utslag på mobil og fra 5 til 0 på stor skjerm. Tab, Shift+Tab og fokusmarkering testet på alle 14 tabellområder på begge bredder. Pil høyre rullet 14 av 14 ved 390 px. Ingen trengte horisontal rulling ved 1440 px. Alle ti etikettkoblinger verifisert i DOM.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Ti filer samsvarte med lokal publiseringspakke. Øvrige skjemaer og dynamiske quizfelt gjenstår. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Ti filer samsvarte med lokal publiseringspakke. Øvrige skjemaer og dynamiske quizfelt gjenstår. PR #14 flettet til main 7260dfb. Begge produksjonsbygg (#53197410075 og #53197410078) besto. På www var ni sider og stilarket med og uten versjonsparameter byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
+
+### 01.01.2027 • Quiz Studio – redigering med tastatur
+
+- I tools/quiz-studio/index.html har dynamiske felt og sletteknapper fått navn med spørsmålsnummer. Radioknappen har eget klikkfelt og navn som følger svarteksten. Synlig fokus beholdes ved typebytte, og flyttes til et logisk felt ved tillegg og sletting. Ingen endring i lagring eller eksportformat.
+- Lokal Chromium med fem flervalgsspørsmål ved 320, 390 og 1440 × 844. Axe i spørsmålslisten gikk fra 25 label- og 5 select-name-utslag til 0 per bredde. Også button-name og label-content-name-mismatch besto. Testet piltast, tre spørsmålstyper, redigering med spesialtegn, tillegg, sletting til tom liste og nedlasting av TXT, CSV og JSON. Verifiserte spørsmålstekst i alle tre og riktig svar i JSON. Ingen horisontal overflyt i testen. Fysisk skjermleser ikke testet.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Quiz-filen samsvarte med lokal publiseringspakke. Avventer publisering.
 
 ## 15.–21. januar • Innhold og søk
 
