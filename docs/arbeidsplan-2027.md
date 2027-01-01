@@ -33,7 +33,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Fem miniatyrer (224 px) og sju tidslinjebilder (1120 px) i WebP. Kun img-kilder endret i om-meg.html og en/om-meg.html. Alle href, inkludert åtte originalbilder per språk, er uendret. publication.json utvidet med 12 filer.
 - Lokal Chromium, summerte unike lokale bilder 900 ms etter lasting, uten ekstern trafikk eller analyse. Begge språk ved 390 × 844 gikk fra 12 489 728 til 1 152 954 byte, ved 1440 × 844 fra 17 337 564 til 1 759 978. Med alle bilder lastet gikk begge fra 17 564 038 til 1 986 452 byte. Ingen vannrett overflyt. Alle bilder dekodet. Visuell stikkprøve av tidslinje og miniatyrer på begge skjermbredder.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og 9 publiseringstester besto. Lokal pakke med 363 filer inkludert 136 HTML-sider. De 14 endrede nettressursene var byteidentiske i pakken. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og 9 publiseringstester besto. Lokal pakke med 363 filer inkludert 136 HTML-sider. De 14 endrede nettressursene var byteidentiske i pakken. PR #13 flettet til main e7502b4. Begge produksjonsbygg (#53190610402 og #53190610418) besto. På www var begge sider og 12 bilder byteidentiske med testversjonen med HTTP 200 og korrekt MIME-type. 22/22 i check-live.py besto.
 
 ### 01.01.2027 • Intensiv facelift – første navigasjonsleveranse
 
@@ -50,7 +50,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 ## 8.–14. januar • Tilgjengelighet og design
 
-- [ ] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
+- [x] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
 - [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
 - [ ] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
 - [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
@@ -60,6 +60,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - assets/js/language.js viser de samme sju valgene og beholder mål og lagring. Knappens tilgjengelige navn starter med synlig språkkode og har lokal instruks. Sentrerte menyen, ga den rulling på lave skjermer og økte kontrasten på språkkodene.
 - I lokal Chromium ved 320 × 568 gikk menyen utenfor skjermen på 12 av 12 sider før og 0 etter (sju SameieNett-sider og fem forsider). Testet åpning med Enter, Tab til første valg og Escape tilbake til knappen. Axe-utslag for avvik mellom synlig og tilgjengelig navn gikk fra 12 til 0. I academy/index.html økte kontrasten på Academy Kids fra 3,37 til 6,01 mot hvitt.
 - Begge forsider besto check-home-navigation.py. Analysepolicy og JS-syntaks besto. Brede tabeller, øvrige skjemaer og fysisk mobil gjenstår. Ved 1440 × 568 besto også alle 12 menytester. Lokal publiseringspakke med 136 HTML-sider samsvarer med begge endrede filer. 2155 referanser, 78 skript og tre regresjonstester besto. PR #12 flettet til main 04dd04f etter to godkjente bygg. Begge produksjonsbygg (#53183307014 og #53183307062) besto. www.ians.no leverte byteidentisk Academy-side og språkfil både med og uten versjonsparameter. Alle 22 sjekker i check-live.py besto, inkludert KI-reportasjen, Copilot og åtte forventede 401-svar.
+
+### 01.01.2027 • Tastatur i SameieNett og feltnavn i to verktøy
+
+- Begge tabellene på alle sju språk i SameieNett har nå tastaturfokus, navn fra eksisterende lokal overskrift og synlig fokusmarkering i assets/sameienett.css. I tools/chess-arena og tools/quiz-studio er fire og seks faste felt koblet til synlige etiketter. Ingen endringer i databehandling eller skript.
+- Lokal Chromium ved 390 og 1440 × 844 på ni sider. Axe-reglene scrollable-region-focusable, label og select-name gikk fra 19 til 0 utslag på mobil og fra 5 til 0 på stor skjerm. Tab, Shift+Tab og fokusmarkering testet på alle 14 tabellområder på begge bredder. Pil høyre rullet 14 av 14 ved 390 px. Ingen trengte horisontal rulling ved 1440 px. Alle ti etikettkoblinger verifisert i DOM.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Ti filer samsvarte med lokal publiseringspakke. Øvrige skjemaer og dynamiske quizfelt gjenstår. Avventer publisering.
 
 ## 15.–21. januar • Innhold og søk
 
