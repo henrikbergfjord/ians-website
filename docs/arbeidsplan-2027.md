@@ -77,14 +77,20 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Fjernet zoomsperre i Memory Grid, Block Grid, Moto Run, Neon Snake og Orbit Defender. Tillater tofingerzoom på spilleflaten. Block Grid ignorerer sekundær peker ved dragstart og har navngitt brettgruppe. Mørkere startknapp i Moto Run. Memory Grid har 16 faste posisjonsnavn, synlig tastaturfokus og statusfelt. Navnene røper ikke sekvensen.
 - Chromium med simulert tofingerbevegelse ved 390 × 844 ga skala 1 før og 5 etter på alle fem. Axe-reglene meta-viewport, button-name, aria-prohibited-attr og color-contrast gikk fra 23 til 0 utslag på mobil. Også null ved 1440 × 844 etter endringen. Testet start, dragstart og slipp i Block Grid, samt en komplett Memory Grid-runde med Enter, 40 poeng og nullstilling. Alle navn var uendret under visning og etter spill. Fysisk telefon og skjermleser ikke testet.
-- Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. Avventer publisering.
+- Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. PR #16 flettet til main 58ef705. Begge produksjonsbygg (#53211852879 og #53211852884) besto. På www var alle fem spillsider byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
 
 ## 15.–21. januar • Innhold og søk
 
 - [ ] Samle kildelenker, datoer og relaterte artikler i KI-serien. Bekreft kildene før innhold endres.
-- [ ] Oppdater nettstedskartet med bekreftede offentlige artikler. Behold noindex og eksisterende tilgangsvalg.
+- [x] Oppdater nettstedskartet med bekreftede offentlige artikler. Behold noindex og eksisterende tilgangsvalg.
 - [ ] Kontroller språkbytte, brutte lenker, metadata og duplikate titler. Skill verktøy fra prosjekter.
 - [ ] Vurder de 36 adressene uten målt vei fra forsiden. Ikke eksponer tekniske eller interne sider.
+
+### 02.01.2027 • Nettstedskart for KI-serien
+
+- sitemap.xml økt fra 44 til 51 unike adresser. La til KI-oversikten og seks tilknyttede artikler, inkludert bryllupsreportasjen. Alle sju var i publiseringslisten og offentlig tilgjengelige med HTTP 200, samsvarende kanonisk URL og uten noindex i HTML eller HTTP-hoder. Alle tidligere oppføringer beholdt. Ingen endringer i robots.txt, tilgang eller artikler.
+- checks/check-live.py utvidet fra 22 til 23 kontroller med sammenligning av publisert XML mot lokal fil, unike adresser og dekning av serien. Sjekker også kanoniske adresser og indekseringsdirektiver for de sju sidene. Lokale negative tester avviste gammel XML, ugyldig XML, duplikater, manglende adresser, feil canonical, noindex, none og HTTP 401 for offentlige artikler.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Nettstedskartet samsvarte med lokal pakke. Avventer publisering.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
