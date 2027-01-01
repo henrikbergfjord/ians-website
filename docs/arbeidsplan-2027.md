@@ -33,7 +33,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Fem miniatyrer (224 px) og sju tidslinjebilder (1120 px) i WebP. Kun img-kilder endret i om-meg.html og en/om-meg.html. Alle href, inkludert åtte originalbilder per språk, er uendret. publication.json utvidet med 12 filer.
 - Lokal Chromium, summerte unike lokale bilder 900 ms etter lasting, uten ekstern trafikk eller analyse. Begge språk ved 390 × 844 gikk fra 12 489 728 til 1 152 954 byte, ved 1440 × 844 fra 17 337 564 til 1 759 978. Med alle bilder lastet gikk begge fra 17 564 038 til 1 986 452 byte. Ingen vannrett overflyt. Alle bilder dekodet. Visuell stikkprøve av tidslinje og miniatyrer på begge skjermbredder.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og 9 publiseringstester besto. Lokal pakke med 363 filer inkludert 136 HTML-sider. De 14 endrede nettressursene var byteidentiske i pakken. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og 9 publiseringstester besto. Lokal pakke med 363 filer inkludert 136 HTML-sider. De 14 endrede nettressursene var byteidentiske i pakken. PR #13 flettet til main e7502b4. Begge produksjonsbygg (#53190610402 og #53190610418) besto. På www var begge sider og 12 bilder byteidentiske med testversjonen med HTTP 200 og korrekt MIME-type. 22/22 i check-live.py besto.
 
 ### 01.01.2027 • Intensiv facelift – første navigasjonsleveranse
 
