@@ -6,3 +6,12 @@ toggle?.addEventListener('click', () => {
   const english = document.documentElement.lang === 'en';
   toggle.textContent = english ? (paused ? 'Resume motion' : 'Pause motion') : (paused ? 'Start bevegelse' : 'Pause bevegelse');
 });
+
+// When Escape closes the mobile menu, return focus to its trigger.
+document.addEventListener('keydown', event => {
+  const homeMenu = document.querySelector('.space-home .menu');
+  const homeNav = document.querySelector('.space-home #main-nav');
+  if (event.key === 'Escape' && homeMenu?.getAttribute('aria-expanded') === 'true' && homeNav?.contains(document.activeElement)) {
+    homeMenu.focus();
+  }
+});

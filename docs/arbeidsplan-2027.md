@@ -1,6 +1,6 @@
-# IANS.no • Arbeidsplan for 30 dager
+# IANS.no • Intensiv arbeidsplan 2027
 
-Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er arbeidsvinduer. Prioriter dokumenterte feil foran planlagt arbeid. Bruk avgrensede endringer som kan rulles tilbake enkeltvis.
+Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 1. januar: første omfattende facelift innen 7 dager, deretter oppfølging. Tidligere datovinduer er kontrollpunkter, ikke ventetid. Prioriter dokumenterte feil foran planlagt arbeid. Bruk avgrensede endringer som kan rulles tilbake enkeltvis.
 
 ## Første leveranse • 30. desember 2026
 
@@ -27,6 +27,14 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er 
 - [ ] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
 - [ ] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
 - [ ] Reduser bildebruken på Om meg fra 12,49 MB mot 2 MB. Bruk små varianter der bilder vises små. Kontroller kvalitet.
+
+
+### 01.01.2027 • Intensiv facelift – første navigasjonsleveranse
+
+- Begge forsider: fire tydelige snarveier i introduksjonen før kloden (KI-nyheter, Copilot, verktøy og bryllupsreportasjen). Engelsk merker norskspråklige mål. Verktøy går direkte til prosjektlisten. Flyttet kostnadsfeltet etter innholdet; kostnadsdialog og kontakt er bevart. Utvidet hovedlandemerket til å omfatte redaksjonelt innhold. Gjeldende menypunkt har aria-current.
+- Forsidespesifikk CSS for lesbare snarveier, romsligere mobilmeny opp til 1000 px og 44 px minimum på meny/bevegelsesknapp. Escape returnerer fokus til menyknappen. Beholdt kloden, miniatyrbilder, bevegelseskontroll og reducerte animasjoner. Ingen endring i tilgang, drift, kostnadsdata eller publiseringsliste.
+- Lokal statisk kontroll: python checks/check-home-navigation.py besto for begge språk; node --check på space.js besto. Sammenligning av HTML verifiserte at alle 23 (norsk) og 20 (engelsk) tidligere unike lenkemål er bevart, samt alle 13 bildereferanser per språk, dialoger og skjemafelter. Alle fire snarveismål finnes i eksisterende publiseringsliste. Prosjektfragmentet finnes i begge målfilene.
+- Åpent: ekte Chromium-visning og interaksjonskontroll ved 320, 390, 768, 1000, 1024 og 1440 px (nettlesermotoren manglet lokalt). Kontroller første mobilskjerm, vannrett overflyt, menytastatur, redusert bevegelse og kostnadsdialog før integrering. Ikke publisert; behold eksisterende main inntil verifikasjon.
 
 ## 8.–14. januar • Tilgjengelighet og design
 
