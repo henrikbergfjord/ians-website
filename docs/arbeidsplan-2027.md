@@ -53,7 +53,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - assets/js/language.js viser de samme sju valgene og beholder mål og lagring. Knappens tilgjengelige navn starter med synlig språkkode og har lokal instruks. Sentrerte menyen, ga den rulling på lave skjermer og økte kontrasten på språkkodene.
 - I lokal Chromium ved 320 × 568 gikk menyen utenfor skjermen på 12 av 12 sider før og 0 etter (sju SameieNett-sider og fem forsider). Testet åpning med Enter, Tab til første valg og Escape tilbake til knappen. Axe-utslag for avvik mellom synlig og tilgjengelig navn gikk fra 12 til 0. I academy/index.html økte kontrasten på Academy Kids fra 3,37 til 6,01 mot hvitt.
-- Begge forsider besto check-home-navigation.py. Analysepolicy og JS-syntaks besto. Brede tabeller, øvrige skjemaer og fysisk mobil gjenstår. Ved 1440 × 568 besto også alle 12 menytester. Lokal publiseringspakke med 136 HTML-sider samsvarer med begge endrede filer. 2155 referanser, 78 skript og tre regresjonstester besto. Avventer integrering og nettbekreftelse.
+- Begge forsider besto check-home-navigation.py. Analysepolicy og JS-syntaks besto. Brede tabeller, øvrige skjemaer og fysisk mobil gjenstår. Ved 1440 × 568 besto også alle 12 menytester. Lokal publiseringspakke med 136 HTML-sider samsvarer med begge endrede filer. 2155 referanser, 78 skript og tre regresjonstester besto. PR #12 flettet til main 04dd04f etter to godkjente bygg. Begge produksjonsbygg (#53183307014 og #53183307062) besto. www.ians.no leverte byteidentisk Academy-side og språkfil både med og uten versjonsparameter. Alle 22 sjekker i check-live.py besto, inkludert KI-reportasjen, Copilot og åtte forventede 401-svar.
 
 ## 15.–21. januar • Innhold og søk
 
