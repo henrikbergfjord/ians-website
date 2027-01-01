@@ -71,7 +71,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - I tools/quiz-studio/index.html har dynamiske felt og sletteknapper fått navn med spørsmålsnummer. Radioknappen har eget klikkfelt og navn som følger svarteksten. Synlig fokus beholdes ved typebytte, og flyttes til et logisk felt ved tillegg og sletting. Ingen endring i lagring eller eksportformat.
 - Lokal Chromium med fem flervalgsspørsmål ved 320, 390 og 1440 × 844. Axe i spørsmålslisten gikk fra 25 label- og 5 select-name-utslag til 0 per bredde. Også button-name og label-content-name-mismatch besto. Testet piltast, tre spørsmålstyper, redigering med spesialtegn, tillegg, sletting til tom liste og nedlasting av TXT, CSV og JSON. Verifiserte spørsmålstekst i alle tre og riktig svar i JSON. Ingen horisontal overflyt i testen. Fysisk skjermleser ikke testet.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Quiz-filen samsvarte med lokal publiseringspakke. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Quiz-filen samsvarte med lokal publiseringspakke. PR #15 flettet til main b664b50. Begge produksjonsbygg (#53204736550 og #53204736563) besto. På www var /tools/quiz-studio/ og /tools/quiz-studio/index.html byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
 
 ## 15.–21. januar • Innhold og søk
 
