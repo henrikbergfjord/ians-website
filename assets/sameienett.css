@@ -732,3 +732,5 @@ body.sameienett-v21::before{
 .sn-hero:before{left:0;right:0}.sn-hero>*{min-width:0}
 
 @media(max-width:700px){.sn-page h1,.sn-page h2,.sn-page h3{overflow-wrap:anywhere}.sn-shell>*{min-width:0}.sn-photo-copy{padding:24px}}
+
+.sn-table-wrap:focus-visible { outline: 3px solid #63e7ff; outline-offset: 3px; }
