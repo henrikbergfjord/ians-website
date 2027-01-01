@@ -11,6 +11,10 @@ PUBLIC = ["", "en/", "copilot.html"] + [
     f"ki-{name}.html" for name in
     "agenter project-sid project-vend kompilator smallville bryllup sosiale-normer".split()
 ]
+IMAGES = [
+    f"assets/responsive/home/{name}.webp" for name in
+    "earth-840 servers-640 grid-400 security-400".split()
+]
 PRIVATE = """booking-admin.html brannkontroll-admin.html ians-analytics.html
 sameie-dashboard.html sameie-aarshjul/ sameie-aarshjul/vedlikehold.html
 sameie-register.html sameie-tilgang-admin.html""".split()
@@ -22,12 +26,15 @@ class Page(HTMLParser):
         self.heading = ""
         self.inside = False
         self.links = set()
+        self.images = set()
         self.feed(html)
         self.close()
 
     def handle_starttag(self, tag, attrs):
         if tag == "h1":
             self.inside = True
+        if tag == "img":
+            self.images.add(dict(attrs).get("src"))
         if tag == "a":
             self.links.add(dict(attrs).get("href"))
 
@@ -48,6 +55,8 @@ def matches(path, status, html):
     page = Page(html)
     if not path and not {"/copilot.html", "/ki-bryllup.html"} <= page.links:
         return False
+    if path in ("", "en/") and any("/" + name not in page.images for name in IMAGES):
+        return False
     local = ROOT / path
     if local.is_dir():
         local /= "index.html"
@@ -59,6 +68,12 @@ def check(path):
     try:
         with urlopen(HOST + path, timeout=15) as response:
             status = response.status
+            if path in IMAGES:
+                expected = (ROOT / path).read_bytes()
+                ok = (status == 200 and response.headers.get_content_type() == "image/webp"
+                      and response.read(len(expected) + 1) == expected)
+                print(path, status, "OK" if ok else "FAIL")
+                return ok
             html = "" if path in PRIVATE else response.read().decode("utf-8")
     except HTTPError as error:
         status, html = error.code, ""
@@ -73,5 +88,5 @@ def check(path):
 
 if __name__ == "__main__":
     with ThreadPoolExecutor(4) as pool:
-        results = list(pool.map(check, PUBLIC + PRIVATE))
+        results = list(pool.map(check, PUBLIC + PRIVATE + IMAGES))
     raise SystemExit(0 if all(results) else 1)

@@ -1,6 +1,6 @@
-# IANS.no • Arbeidsplan for 30 dager
+# IANS.no • Intensiv arbeidsplan 2027
 
-Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er arbeidsvinduer. Prioriter dokumenterte feil foran planlagt arbeid. Bruk avgrensede endringer som kan rulles tilbake enkeltvis.
+Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 1. januar: første omfattende facelift innen 7 dager, deretter oppfølging. Tidligere datovinduer er kontrollpunkter, ikke ventetid. Prioriter dokumenterte feil foran planlagt arbeid. Bruk avgrensede endringer som kan rulles tilbake enkeltvis.
 
 ## Første leveranse • 30. desember 2026
 
@@ -13,15 +13,34 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Datoene er 
 
 ## 31. desember – 2. januar • Publisering
 
-- [ ] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
+- [x] Finn aktiv versjon for www.ians.no og kartlegg de to Azure-jobbene. Bevar oppsettet. Test de åtte nye adressene mot forventet tittel og HTTP 200. Bekreft at tilgangsbeskyttede sider fortsatt er beskyttet.
 - [x] Legg til en gjenbrukbar skrivebeskyttet publiseringskontroll for offentlige sider. Test feil og riktig innhold uten å sende skjemaer.
-- [ ] Integrer og kontroller bildene i produksjon når køen er avklart.
+- [x] Integrer og kontroller bildene i produksjon når køen er avklart.
+
+01.01.2027 • main og arbeidsgrenen var på 81c20f9. Begge forsidene på www ga samme Git-blob som index.html og en/index.html. De fire WebP-filene fra 0c028ab er integrert og levert byte for byte med riktig MIME-type. Dette identifiserer innholdet, ikke hvilken Azure-instans som betjener domenet.
+
+- Utvidet checks/check-live.py fra 18 til 22 GET-kontroller. Begge språk må referere til alle fire bildene. 22/22 besto på www, inkludert ti offentlige sider med forventet H1, begge direktelenker og åtte beskyttede adresser med 401. 30 lokale sjekker besto, også for fjernede referanser, avkortede, forlengede og endrede filer og feil MIME-type.
+- Begge Azure-jobbene bruker dist-public og api ved push til main og ved pull requests mot main. ambitious-flower kjører også analysepolicy. Bekreftet black-bush #52854846479 fullført med suksess og ambitious-flower #52854846408 feilet i Build And Deploy. Ingen kjøringer returnert for 81c20f9. Åpent punkt er å bekrefte domenekoblingen og siste jobb-ID ved neste ordinære utrulling. Ingen endring i driftsoppsett.
 
 ## 3.–7. januar • Mobil og ytelse
 
-- [ ] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
-- [ ] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
+- [x] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
+- [x] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
 - [ ] Reduser bildebruken på Om meg fra 12,49 MB mot 2 MB. Bruk små varianter der bilder vises små. Kontroller kvalitet.
+
+
+### 01.01.2027 • Intensiv facelift – første navigasjonsleveranse
+
+- Begge forsider: fire tydelige snarveier i introduksjonen før kloden (KI-nyheter, Copilot, verktøy og bryllupsreportasjen). Engelsk merker norskspråklige mål. Verktøy går direkte til prosjektlisten. Flyttet kostnadsfeltet etter innholdet; kostnadsdialog og kontakt er bevart. Utvidet hovedlandemerket til å omfatte redaksjonelt innhold. Gjeldende menypunkt har aria-current.
+- Forsidespesifikk CSS for lesbare snarveier, romsligere mobilmeny opp til 1000 px og 44 px minimum på meny/bevegelsesknapp. Escape returnerer fokus til menyknappen. Beholdt kloden, miniatyrbilder, bevegelseskontroll og reducerte animasjoner. Ingen endring i tilgang, drift, kostnadsdata eller publiseringsliste.
+- Lokal statisk kontroll: python checks/check-home-navigation.py besto for begge språk; node --check på space.js besto. Sammenligning av HTML verifiserte at alle 23 (norsk) og 20 (engelsk) tidligere unike lenkemål er bevart, samt alle 13 bildereferanser per språk, dialoger og skjemafelter. Alle fire snarveismål finnes i eksisterende publiseringsliste. Prosjektfragmentet finnes i begge målfilene.
+- Åpent: ekte Chromium-visning og interaksjonskontroll ved 320, 390, 768, 1000, 1024 og 1440 px (nettlesermotoren manglet lokalt). Kontroller første mobilskjerm, vannrett overflyt, menytastatur, redusert bevegelse og kostnadsdialog før integrering. Ikke publisert; behold eksisterende main inntil verifikasjon.
+
+### 01.01.2027 • Nettlesertest og tastaturfokus
+
+- På begge forsider mistet mobilbrukere tastaturfokus når kontaktvinduet ble lukket. assets/ians-space/space.js setter nå fokus på den synlige menyknappen før vinduet åpnes fra mobilmenyen. Oppdatert skriptversjon i index.html og en/index.html. På stor skjerm går fokus tilbake til Kontakt.
+- Chromium med lokale publiseringsfiler, uten eksterne kall eller innsending. Norsk og engelsk, normal og redusert bevegelse, bredder 320, 390, 768, 1000, 1024 og 1440 px. Alle 24 kombinasjoner besto. Alle fire snarveier var synlige uten horisontal rulling. Ved 320 × 568 sluttet snarveiene på 529 px (nb) og 556 px (en). Testet menytastatur, fokus etter lukking, dialoger for kontakt og kostnader, bevegelsespause og redusert bevegelse.
+- Bestått lokalt før integrering: check-home-navigation.py, JS-syntaks, analysepolicy, 38 Node-tester, 12 lokale KI-tester og publiseringskontroll av 136 HTML-sider med 2 155 lokale referanser. Ingen endringer i skjemaer, tilgang eller kostnadslogikk. Produksjonskontroll loggføres separat etter utrulling.
 
 ## 8.–14. januar • Tilgjengelighet og design
 
