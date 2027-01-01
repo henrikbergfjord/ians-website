@@ -90,7 +90,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - sitemap.xml økt fra 44 til 51 unike adresser. La til KI-oversikten og seks tilknyttede artikler, inkludert bryllupsreportasjen. Alle sju var i publiseringslisten og offentlig tilgjengelige med HTTP 200, samsvarende kanonisk URL og uten noindex i HTML eller HTTP-hoder. Alle tidligere oppføringer beholdt. Ingen endringer i robots.txt, tilgang eller artikler.
 - checks/check-live.py utvidet fra 22 til 23 kontroller med sammenligning av publisert XML mot lokal fil, unike adresser og dekning av serien. Sjekker også kanoniske adresser og indekseringsdirektiver for de sju sidene. Lokale negative tester avviste gammel XML, ugyldig XML, duplikater, manglende adresser, feil canonical, noindex, none og HTTP 401 for offentlige artikler.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Nettstedskartet samsvarte med lokal pakke. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Nettstedskartet samsvarte med lokal pakke. PR #17 flettet til main 1285914. Begge produksjonsbygg (#53219064312 og #53219064329) besto. På ians.no og www.ians.no var sitemap.xml byteidentisk med testversjonen med HTTP 200. 23/23 i check-live.py besto. Faktisk indeksering hos søkemotorer er ikke målt.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
