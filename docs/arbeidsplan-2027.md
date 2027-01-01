@@ -49,6 +49,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - [ ] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
 - [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
 
+### 01.01.2027 • Språkvalg og Academy Kids
+
+- assets/js/language.js viser de samme sju valgene og beholder mål og lagring. Knappens tilgjengelige navn starter med synlig språkkode og har lokal instruks. Sentrerte menyen, ga den rulling på lave skjermer og økte kontrasten på språkkodene.
+- I lokal Chromium ved 320 × 568 gikk menyen utenfor skjermen på 12 av 12 sider før og 0 etter (sju SameieNett-sider og fem forsider). Testet åpning med Enter, Tab til første valg og Escape tilbake til knappen. Axe-utslag for avvik mellom synlig og tilgjengelig navn gikk fra 12 til 0. I academy/index.html økte kontrasten på Academy Kids fra 3,37 til 6,01 mot hvitt.
+- Begge forsider besto check-home-navigation.py. Analysepolicy og JS-syntaks besto. Brede tabeller, øvrige skjemaer og fysisk mobil gjenstår. Ved 1440 × 568 besto også alle 12 menytester. Lokal publiseringspakke med 136 HTML-sider samsvarer med begge endrede filer. 2155 referanser, 78 skript og tre regresjonstester besto. Avventer integrering og nettbekreftelse.
+
 ## 15.–21. januar • Innhold og søk
 
 - [ ] Samle kildelenker, datoer og relaterte artikler i KI-serien. Bekreft kildene før innhold endres.
