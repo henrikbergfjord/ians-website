@@ -40,7 +40,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - På begge forsider mistet mobilbrukere tastaturfokus når kontaktvinduet ble lukket. assets/ians-space/space.js setter nå fokus på den synlige menyknappen før vinduet åpnes fra mobilmenyen. Oppdatert skriptversjon i index.html og en/index.html. På stor skjerm går fokus tilbake til Kontakt.
 - Chromium med lokale publiseringsfiler, uten eksterne kall eller innsending. Norsk og engelsk, normal og redusert bevegelse, bredder 320, 390, 768, 1000, 1024 og 1440 px. Alle 24 kombinasjoner besto. Alle fire snarveier var synlige uten horisontal rulling. Ved 320 × 568 sluttet snarveiene på 529 px (nb) og 556 px (en). Testet menytastatur, fokus etter lukking, dialoger for kontakt og kostnader, bevegelsespause og redusert bevegelse.
-- Bestått lokalt før integrering: check-home-navigation.py, JS-syntaks, analysepolicy, 38 Node-tester, 12 lokale KI-tester og publiseringskontroll av 136 HTML-sider med 2 155 lokale referanser. Ingen endringer i skjemaer, tilgang eller kostnadslogikk. Produksjonskontroll loggføres separat etter utrulling.
+- Bestått lokalt før integrering: check-home-navigation.py, JS-syntaks, analysepolicy, 38 Node-tester, 12 lokale KI-tester og publiseringskontroll av 136 HTML-sider med 2 155 lokale referanser. Ingen endringer i skjemaer, tilgang eller kostnadslogikk. PR #11 flettet til main (aa68423). Begge produksjonsbygg besto, black-bush #53169439394 og ambitious-flower #53169439441. Etter utrulling var /, /en/, space.css og space.js på www byteidentiske med testede filer. 22/22 kontroller besto inkludert begge direktelenkene og åtte HTTP 401. Bruk event=push ved oppslag i Actions. Dette bekreftet også begge byggene for 81c20f9 (#52922092145 og #52922092122). Domenets Azure-instans er fortsatt ikke identifisert.
 
 ## 8.–14. januar • Tilgjengelighet og design
 
@@ -48,6 +48,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
 - [ ] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
 - [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
+
+### 01.01.2027 • Språkvalg og Academy Kids
+
+- assets/js/language.js viser de samme sju valgene og beholder mål og lagring. Knappens tilgjengelige navn starter med synlig språkkode og har lokal instruks. Sentrerte menyen, ga den rulling på lave skjermer og økte kontrasten på språkkodene.
+- I lokal Chromium ved 320 × 568 gikk menyen utenfor skjermen på 12 av 12 sider før og 0 etter (sju SameieNett-sider og fem forsider). Testet åpning med Enter, Tab til første valg og Escape tilbake til knappen. Axe-utslag for avvik mellom synlig og tilgjengelig navn gikk fra 12 til 0. I academy/index.html økte kontrasten på Academy Kids fra 3,37 til 6,01 mot hvitt.
+- Begge forsider besto check-home-navigation.py. Analysepolicy og JS-syntaks besto. Brede tabeller, øvrige skjemaer og fysisk mobil gjenstår. Ved 1440 × 568 besto også alle 12 menytester. Lokal publiseringspakke med 136 HTML-sider samsvarer med begge endrede filer. 2155 referanser, 78 skript og tre regresjonstester besto. Avventer integrering og nettbekreftelse.
 
 ## 15.–21. januar • Innhold og søk
 
