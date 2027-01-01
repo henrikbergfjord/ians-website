@@ -15,3 +15,12 @@ document.addEventListener('keydown', event => {
     homeMenu.focus();
   }
 });
+
+// The mobile contact link disappears when home.js closes the menu.
+// Give showModal() a visible focus target to restore on close.
+document.querySelector('.space-home #main-nav [data-dialog="kontakt"]')?.addEventListener('click', () => {
+  const trigger = document.querySelector('.space-home .menu');
+  if (trigger?.getAttribute('aria-expanded') === 'true' && trigger.getClientRects().length) {
+    trigger.focus();
+  }
+}, { capture: true });

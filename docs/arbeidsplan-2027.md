@@ -24,8 +24,8 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 ## 3.–7. januar • Mobil og ytelse
 
-- [ ] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
-- [ ] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
+- [x] Plasser lenker til KI-nyheter, Copilot og verktøykatalogen i første mobilskjerm. Behold direktelenken til bryllupsreportasjen.
+- [x] Flytt driftsfeltet etter hovedinnholdet og behold kostnadsdialogen. Test begge språk og redusert bevegelse.
 - [ ] Reduser bildebruken på Om meg fra 12,49 MB mot 2 MB. Bruk små varianter der bilder vises små. Kontroller kvalitet.
 
 
@@ -35,6 +35,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Forsidespesifikk CSS for lesbare snarveier, romsligere mobilmeny opp til 1000 px og 44 px minimum på meny/bevegelsesknapp. Escape returnerer fokus til menyknappen. Beholdt kloden, miniatyrbilder, bevegelseskontroll og reducerte animasjoner. Ingen endring i tilgang, drift, kostnadsdata eller publiseringsliste.
 - Lokal statisk kontroll: python checks/check-home-navigation.py besto for begge språk; node --check på space.js besto. Sammenligning av HTML verifiserte at alle 23 (norsk) og 20 (engelsk) tidligere unike lenkemål er bevart, samt alle 13 bildereferanser per språk, dialoger og skjemafelter. Alle fire snarveismål finnes i eksisterende publiseringsliste. Prosjektfragmentet finnes i begge målfilene.
 - Åpent: ekte Chromium-visning og interaksjonskontroll ved 320, 390, 768, 1000, 1024 og 1440 px (nettlesermotoren manglet lokalt). Kontroller første mobilskjerm, vannrett overflyt, menytastatur, redusert bevegelse og kostnadsdialog før integrering. Ikke publisert; behold eksisterende main inntil verifikasjon.
+
+### 01.01.2027 • Nettlesertest og tastaturfokus
+
+- På begge forsider mistet mobilbrukere tastaturfokus når kontaktvinduet ble lukket. assets/ians-space/space.js setter nå fokus på den synlige menyknappen før vinduet åpnes fra mobilmenyen. Oppdatert skriptversjon i index.html og en/index.html. På stor skjerm går fokus tilbake til Kontakt.
+- Chromium med lokale publiseringsfiler, uten eksterne kall eller innsending. Norsk og engelsk, normal og redusert bevegelse, bredder 320, 390, 768, 1000, 1024 og 1440 px. Alle 24 kombinasjoner besto. Alle fire snarveier var synlige uten horisontal rulling. Ved 320 × 568 sluttet snarveiene på 529 px (nb) og 556 px (en). Testet menytastatur, fokus etter lukking, dialoger for kontakt og kostnader, bevegelsespause og redusert bevegelse.
+- Bestått lokalt før integrering: check-home-navigation.py, JS-syntaks, analysepolicy, 38 Node-tester, 12 lokale KI-tester og publiseringskontroll av 136 HTML-sider med 2 155 lokale referanser. Ingen endringer i skjemaer, tilgang eller kostnadslogikk. Produksjonskontroll loggføres separat etter utrulling.
 
 ## 8.–14. januar • Tilgjengelighet og design
 
