@@ -52,7 +52,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - [x] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
 - [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
-- [ ] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
+- [x] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
 - [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
 
 ### 01.01.2027 • Språkvalg og Academy Kids
@@ -71,7 +71,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - I tools/quiz-studio/index.html har dynamiske felt og sletteknapper fått navn med spørsmålsnummer. Radioknappen har eget klikkfelt og navn som følger svarteksten. Synlig fokus beholdes ved typebytte, og flyttes til et logisk felt ved tillegg og sletting. Ingen endring i lagring eller eksportformat.
 - Lokal Chromium med fem flervalgsspørsmål ved 320, 390 og 1440 × 844. Axe i spørsmålslisten gikk fra 25 label- og 5 select-name-utslag til 0 per bredde. Også button-name og label-content-name-mismatch besto. Testet piltast, tre spørsmålstyper, redigering med spesialtegn, tillegg, sletting til tom liste og nedlasting av TXT, CSV og JSON. Verifiserte spørsmålstekst i alle tre og riktig svar i JSON. Ingen horisontal overflyt i testen. Fysisk skjermleser ikke testet.
-- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Quiz-filen samsvarte med lokal publiseringspakke. Avventer publisering.
+- Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Quiz-filen samsvarte med lokal publiseringspakke. PR #15 flettet til main b664b50. Begge produksjonsbygg (#53204736550 og #53204736563) besto. På www var /tools/quiz-studio/ og /tools/quiz-studio/index.html byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
+
+### 01.01.2027 • Mobilzoom og spill
+
+- Fjernet zoomsperre i Memory Grid, Block Grid, Moto Run, Neon Snake og Orbit Defender. Tillater tofingerzoom på spilleflaten. Block Grid ignorerer sekundær peker ved dragstart og har navngitt brettgruppe. Mørkere startknapp i Moto Run. Memory Grid har 16 faste posisjonsnavn, synlig tastaturfokus og statusfelt. Navnene røper ikke sekvensen.
+- Chromium med simulert tofingerbevegelse ved 390 × 844 ga skala 1 før og 5 etter på alle fem. Axe-reglene meta-viewport, button-name, aria-prohibited-attr og color-contrast gikk fra 23 til 0 utslag på mobil. Også null ved 1440 × 844 etter endringen. Testet start, dragstart og slipp i Block Grid, samt en komplett Memory Grid-runde med Enter, 40 poeng og nullstilling. Alle navn var uendret under visning og etter spill. Fysisk telefon og skjermleser ikke testet.
+- Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. Avventer publisering.
 
 ## 15.–21. januar • Innhold og søk
 
