@@ -85,6 +85,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Chromium ved 320, 390 og 1440 px. Antall navigasjonslenker med høyde minst 44 px gikk fra henholdsvis 6, 4 og 3 til 12 av 12 ved alle bredder. Hoppelenke og neste reportasje fungerte, ingen horisontal overflyt eller automatiske axe-utslag. Ingen fysisk mobiltest.
 - Lokal bygging, navigasjon, analysepolicy, 2161 lokale referanser og 9 sikkerhetstester besto. PR #18 integrert i main (048046e). Begge bygg besto før og etter fletting. Alle tre HTML-filer og stilarket svarte HTTP 200 og var byteidentiske med testede filer på www.ians.no. 23/23 driftskontroller besto.
 
+### 02.01.2027 • Academy Kids og offentlig skjema for årshjul
+
+- Mørkere blå bakgrunn på knapper i academy/kids/index.html og family/{index,foreldre,personvern}.html. I sameie-aarshjul-tilgang.html er de fire synlige etikettene koblet til feltene. Feltet utenfor skjermen har fått en instruks for skjermlesere. Skript og tilgang er uendret.
+- Chromium ved 320, 390 og 1440 px, uten innsending. Per bredde gikk axe fra 10 kontrastutslag og 3 etikettutslag til null på de fem sidene. Klikk på etikett fokuserte rett felt for 4 av 4 mot 0 av 4 før. Ikke testet fysisk mobil eller innlogget visning. Feltene i det skjermede årshjulet gjenstår.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto lokalt. Avventer publisering av kontrast og etiketter.
+
 ## 15.–21. januar • Innhold og søk
 
 - [ ] Samle kildelenker, datoer og relaterte artikler i KI-serien. Bekreft kildene før innhold endres.
