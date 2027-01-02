@@ -89,7 +89,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Mørkere blå bakgrunn på knapper i academy/kids/index.html og family/{index,foreldre,personvern}.html. I sameie-aarshjul-tilgang.html er de fire synlige etikettene koblet til feltene. Feltet utenfor skjermen har fått en instruks for skjermlesere. Skript og tilgang er uendret.
 - Chromium ved 320, 390 og 1440 px, uten innsending. Per bredde gikk axe fra 10 kontrastutslag og 3 etikettutslag til null på de fem sidene. Klikk på etikett fokuserte rett felt for 4 av 4 mot 0 av 4 før. Ikke testet fysisk mobil eller innlogget visning. Feltene i det skjermede årshjulet gjenstår.
-- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto lokalt. Avventer publisering av kontrast og etiketter.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto lokalt. PR #19 integrert i main (6251ddd). Begge bygg besto før og etter fletting. Fem filer og to mappeadresser på www.ians.no svarte HTTP 200 med byteidentisk innhold. 23/23 driftskontroller besto.
 
 ## 15.–21. januar • Innhold og søk
 
