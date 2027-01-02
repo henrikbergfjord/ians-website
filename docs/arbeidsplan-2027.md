@@ -126,7 +126,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - I tools/onedrive-organizer fikk workspace.html og index-legacy.html egne titler. Den gamle startsiden forklarer nå veien videre. cleanup, download, duplicates, explore, media og scan har hver sin beskrivelse, delingstekst og knappetekst. Alle skript, lenkemål, robots-direktiver og advarsler om filendringer er bevart. Ingen nye innganger fra forsiden.
 - 136 HTML-filer kontrollert. To par like titler før, ingen etter. Seks identiske beskrivelser er nå unike. Antall filer uten beskrivelse gikk fra 25 til 24. Tekniske og skjermede sider vurderes separat.
-- Lokal Chromium ved 320, 390 og 1440 px. Åtte unike titler og 18 av 18 tastaturtester til riktig arbeidsadresse med fokusparameter. Ingen vannrett overflyt på de sju inngangssidene. Eksterne skriptfiler blokkert i testen. Ingen innlogging eller arbeid med OneDrive-data. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. Avventer publisering av OneDrive-tekstene.
+- Lokal Chromium ved 320, 390 og 1440 px. Åtte unike titler og 18 av 18 tastaturtester til riktig arbeidsadresse med fokusparameter. Ingen vannrett overflyt på de sju inngangssidene. Eksterne skriptfiler blokkert i testen. Ingen innlogging eller arbeid med OneDrive-data. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. PR #23 integrert i main (47d4d9f). Begge bygg besto før og etter fletting. Alle åtte endrede sider, index.html, copilot.html og ki-bryllup.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
