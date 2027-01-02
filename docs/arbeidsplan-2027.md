@@ -169,7 +169,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 ### 02.01.2027 • Tastatur i SameieNett og iPhone-sammenligningen
 
 - Fire forklaringssider i SameieNett har fått statuspanel med inaktiv lukket tilstand, større lukkeknapp, rulling ved lav skjermhøyde og fokusretur. På distribusjonssiden fikk fire svitsjer egne knapper adskilt fra de 32 portene. Tidslinjen og tabellen på iphone-compare.html kan fokuseres og rulles med piltast.
-- Chromium ved 320 × 480, 390 × 844 og 1440 × 844. 147 av 147 tastaturtester av åpning, lukking og fokusretur besto, i tillegg til seks museklikkprøver og piltast ved overflyt. Axe WCAG 2.0/2.1 A og AA på de fem sidene ved 390 px gikk fra fem sider med utslag til null. Heller ingen utslag ved de andre breddene eller i testede åpne paneler. Forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av tastaturrettelsene.
+- Chromium ved 320 × 480, 390 × 844 og 1440 × 844. 147 av 147 tastaturtester av åpning, lukking og fokusretur besto, i tillegg til seks museklikkprøver og piltast ved overflyt. Axe WCAG 2.0/2.1 A og AA på de fem sidene ved 390 px gikk fra fem sider med utslag til null. Heller ingen utslag ved de andre breddene eller i testede åpne paneler. Forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. PR #29 integrert i main (57313a0). Begge bygg besto før og etter fletting. De fem endrede sidene, forsiden, Copilot og KI-reportasjen ga HTTP 200 med byteidentisk innhold på www.ians.no. 23/23 driftskontroller besto.
 - Fem sider med kontrastfunn fra gjennomgangen gjenstår. Ingen fysisk mobil- eller skjermlesertest.
 
 ## Daglig arbeidsmåte
