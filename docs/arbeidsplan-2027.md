@@ -53,7 +53,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - [x] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
 - [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
 - [x] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
-- [ ] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
+- [x] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
 
 ### 01.01.2027 • Språkvalg og Academy Kids
 
@@ -78,6 +78,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Fjernet zoomsperre i Memory Grid, Block Grid, Moto Run, Neon Snake og Orbit Defender. Tillater tofingerzoom på spilleflaten. Block Grid ignorerer sekundær peker ved dragstart og har navngitt brettgruppe. Mørkere startknapp i Moto Run. Memory Grid har 16 faste posisjonsnavn, synlig tastaturfokus og statusfelt. Navnene røper ikke sekvensen.
 - Chromium med simulert tofingerbevegelse ved 390 × 844 ga skala 1 før og 5 etter på alle fem. Axe-reglene meta-viewport, button-name, aria-prohibited-attr og color-contrast gikk fra 23 til 0 utslag på mobil. Også null ved 1440 × 844 etter endringen. Testet start, dragstart og slipp i Block Grid, samt en komplett Memory Grid-runde med Enter, 40 poeng og nullstilling. Alle navn var uendret under visning og etter spill. Fysisk telefon og skjermleser ikke testet.
 - Forsiden på begge språk, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Fem filer samsvarte med lokal publiseringspakke. PR #16 flettet til main 58ef705. Begge produksjonsbygg (#53211852879 og #53211852884) besto. På www var alle fem spillsider byteidentiske med testversjonen med HTTP 200. 22/22 i check-live.py besto.
+
+### 02.01.2027 • Felles navigasjon i de tre første KI-reportasjene
+
+- ki-smallville.html, ki-project-sid.html og ki-sosiale-normer.html deler assets/ki-serie.css via publication.json. Beholdt illustrasjoner og artikkeltekst. La til hoppelenke, navngitte menyer, felles knapper og synlig tastaturfokus.
+- Chromium ved 320, 390 og 1440 px. Antall navigasjonslenker med høyde minst 44 px gikk fra henholdsvis 6, 4 og 3 til 12 av 12 ved alle bredder. Hoppelenke og neste reportasje fungerte, ingen horisontal overflyt eller automatiske axe-utslag. Ingen fysisk mobiltest.
+- Lokal bygging, navigasjon, analysepolicy, 2161 lokale referanser og 9 sikkerhetstester besto. Avventer publisering av navigasjonen.
 
 ## 15.–21. januar • Innhold og søk
 
