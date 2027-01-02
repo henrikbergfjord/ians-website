@@ -158,6 +158,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - [ ] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
 - [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
 
+### 02.01.2027 • Etterkontroll av publiseringslisten
+
+- Før endring var alle 136 adresser på nett som forventet. HTTP 200 gikk fra 120 til 128, HTTP 404 fra 8 til 0 og HTTP 401 var uendret på 8. Alle åtte tidligere manglende sider var med i KI-serien eller Copilot.
+- Lokal Chromium ved 390 og 1440 px viste ingen vannrett sideoverflyt på 136 sider. Alle 147 lokale bildeforekomster med kilde kunne dekodes. Axe ved 390 px med WCAG 2.0/2.1 A og AA, samme tre videresendinger unntatt som i desember, viste utslag på 15 sider mot opprinnelig 39.
+- Fjernet 15 innganger til det private konseptet fra dk, fi, is, se og tl samt tilhørende lenkeskript. Beholdt alle andre lenkemål, klokke, språkvelger og separat løsning. Ingen endring av tilgang. Fem språkforsider gikk fra fem sider med navneavvik til null ved hver av 320, 390 og 1440 px.
+- La til alternativ tekst for bildevalget i middagsplanleggeren. Lokal forhåndsvisning og tømming med syntetisk bilde besto ved alle tre bredder uten opplasting. Forsider, analysepolicy, 2179 lokale referanser, bygg og ti tester besto. Avventer publisering og ny måling.
+
 ## Daglig arbeidsmåte
 
 Les status og fersk main først. Før logg på arbeidsgrenen med dato, berørte filer, utførte kontroller og status. Skill testet lokalt, integrert og bekreftet på nett. Hold igjen nye produksjonsbygg ved kø. Ikke overskriv parallelle endringer. Bruk alltid siste felles grunnlag. Ingen endringer i tilgang, innlogging, driftshemmeligheter eller utgifter. Ved blokkering velges neste uavhengige oppgave.

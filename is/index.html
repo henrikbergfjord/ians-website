@@ -1172,9 +1172,6 @@
 <a href="/tools/money-planner/index.html">Fjármál</a>
 <a href="/teknisk.html#verktoy">IANS Lab</a>
 <a href="/teknisk.html">Portal</a>
-<a class="axion-nav" data-axion-link="" href="#" rel="noopener noreferrer" target="_blank">
-                    AXION GRID
-                </a>
 </nav>
 <div class="local-time">
 <span class="local-time-item local-date">
@@ -1260,12 +1257,6 @@
 <span>
 <strong>DNS</strong>
 <small>Network</small>
-</span>
-</a>
-<a aria-label="Åpne AXION GRID privat firmakonsept" class="ians-planet axion" data-axion-link="" href="#" rel="noopener noreferrer" target="_blank">
-<span>
-<strong>AXION GRID</strong>
-<small>Private</small>
 </span>
 </a>
 </div>
@@ -1442,14 +1433,6 @@
 </span>
 <span class="compact-arrow">→</span>
 </a>
-<a class="compact-link axion-compact-link" data-axion-link="" href="#" rel="noopener noreferrer" target="_blank">
-<span aria-hidden="true" class="compact-glyph private-glyph"></span>
-<span>
-<strong>AXION GRID</strong>
-<small>Einkarekið viðskiptahugtak · aðgangur nauðsynlegur</small>
-</span>
-<span class="compact-arrow">→</span>
-</a>
 </div>
 </div>
 </section>
@@ -1460,24 +1443,6 @@
         </div>
 </footer>
 <script>
-        /*
-         * AXION GRID URL
-         * Bytt bare denne linjen når Azure Static Web App-adressen er klar.
-         */
-        const AXION_URL = "https://zealous-pond-02b149c10.7.azurestaticapps.net";
-
-        document.querySelectorAll("[data-axion-link]").forEach((link) => {
-            if (AXION_URL.includes("REPLACE-WITH-YOUR-AXION-AZURE-URL")) {
-                link.addEventListener("click", (event) => {
-                    event.preventDefault();
-                    alert("AXION GRID er lagt inn på ians.no, men Azure-adressen må legges inn før lenken kan åpnes.");
-                });
-                link.title = "Privat AXION GRID · Azure-adresse mangler";
-            } else {
-                link.href = AXION_URL;
-            }
-        });
-
         function updateLocalDateTime() {
             const now = new Date();
 
