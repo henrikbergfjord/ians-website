@@ -51,7 +51,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 ## 8.–14. januar • Tilgjengelighet og design
 
 - [x] Samordne synlig og opplest språkvalg. Test tastaturnavigasjon i brede tabeller.
-- [ ] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
+- [x] Rett kontrast i Academy og tilgjengelige navn i skjemaer. Test åpne og lukkede menyer.
 - [x] Rett mobilzoom og navn på skjulte kort i spill uten å avsløre kortverdier.
 - [x] Prøv felles toppfelt, knappestil, fokusmarkering og navigasjon på tre sider. Behold lokal identitet.
 
@@ -89,7 +89,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Mørkere blå bakgrunn på knapper i academy/kids/index.html og family/{index,foreldre,personvern}.html. I sameie-aarshjul-tilgang.html er de fire synlige etikettene koblet til feltene. Feltet utenfor skjermen har fått en instruks for skjermlesere. Skript og tilgang er uendret.
 - Chromium ved 320, 390 og 1440 px, uten innsending. Per bredde gikk axe fra 10 kontrastutslag og 3 etikettutslag til null på de fem sidene. Klikk på etikett fokuserte rett felt for 4 av 4 mot 0 av 4 før. Ikke testet fysisk mobil eller innlogget visning. Feltene i det skjermede årshjulet gjenstår.
-- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto lokalt. Avventer publisering av kontrast og etiketter.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto lokalt. PR #19 integrert i main (6251ddd). Begge bygg besto før og etter fletting. Fem filer og to mappeadresser på www.ians.no svarte HTTP 200 med byteidentisk innhold. 23/23 driftskontroller besto.
+
+### 02.01.2027 • Årshjul og etterkontroll av menyer
+
+- sameie-aarshjul/index.html fikk ni eksplisitte etikettkoblinger og lysere tekst for tomme perioder. Skript uendret. Ingen innsending, innlogging eller bruk av lagrede data.
+- Lokal Chromium ved 320, 390 og 1440 px. Per bredde gikk axe fra 12 til 0 utslag for heldag og 14 til 0 med klokkeslett. Alle ni etiketter fokuserte riktig felt. Vis/skjul for tid og varsling besto. Begge forsider beholdt bryllupslenken, synlig skrivebordsmeny og mobilmeny med Enter, Escape og fokusretur.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto. Avslutter punktet for registrerte skjemafunn, Academy og menyer. Dynamiske vedlikeholdsfelt med data og fysisk mobil er ikke testet. Avventer publisering av årshjulet.
 
 ## 15.–21. januar • Innhold og søk
 
