@@ -114,6 +114,7 @@ INCLUDE = (
 )
 
 EXCLUDE = (
+    "it-nyheter.html",
     "personvern.html",
     "brannkontroll-personvern.html",
     "tools/website-builder/index.html",
