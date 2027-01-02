@@ -95,7 +95,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - sameie-aarshjul/index.html fikk ni eksplisitte etikettkoblinger og lysere tekst for tomme perioder. Skript uendret. Ingen innsending, innlogging eller bruk av lagrede data.
 - Lokal Chromium ved 320, 390 og 1440 px. Per bredde gikk axe fra 12 til 0 utslag for heldag og 14 til 0 med klokkeslett. Alle ni etiketter fokuserte riktig felt. Vis/skjul for tid og varsling besto. Begge forsider beholdt bryllupslenken, synlig skrivebordsmeny og mobilmeny med Enter, Escape og fokusretur.
-- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto. Avslutter punktet for registrerte skjemafunn, Academy og menyer. Dynamiske vedlikeholdsfelt med data og fysisk mobil er ikke testet. Avventer publisering av årshjulet.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto. Avslutter punktet for registrerte skjemafunn, Academy og menyer. Dynamiske vedlikeholdsfelt med data og fysisk mobil er ikke testet. PR #20 integrert i main (de7eaaa). Begge bygg besto før og etter fletting. 23/23 driftskontroller besto. Både mappe og index.html ga HTTP 401 som forventet uten innlogging. Publisert innhold bak innlogging er ikke kontrollert visuelt.
 
 ## 15.–21. januar • Innhold og søk
 
@@ -109,6 +109,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - sitemap.xml økt fra 44 til 51 unike adresser. La til KI-oversikten og seks tilknyttede artikler, inkludert bryllupsreportasjen. Alle sju var i publiseringslisten og offentlig tilgjengelige med HTTP 200, samsvarende kanonisk URL og uten noindex i HTML eller HTTP-hoder. Alle tidligere oppføringer beholdt. Ingen endringer i robots.txt, tilgang eller artikler.
 - checks/check-live.py utvidet fra 22 til 23 kontroller med sammenligning av publisert XML mot lokal fil, unike adresser og dekning av serien. Sjekker også kanoniske adresser og indekseringsdirektiver for de sju sidene. Lokale negative tester avviste gammel XML, ugyldig XML, duplikater, manglende adresser, feil canonical, noindex, none og HTTP 401 for offentlige artikler.
 - Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Nettstedskartet samsvarte med lokal pakke. PR #17 flettet til main 1285914. Begge produksjonsbygg (#53219064312 og #53219064329) besto. På ians.no og www.ians.no var sitemap.xml byteidentisk med testversjonen med HTTP 200. 23/23 i check-live.py besto. Faktisk indeksering hos søkemotorer er ikke målt.
+
+### 02.01.2027 • Felles navigasjon i hele serien om KI-agenter
+
+- ki-project-vend.html, ki-kompilator.html og ki-bryllup.html bruker nå assets/ki-serie.css, med hoppelenke, navngitte menyer og synlig fokus. Hovedinnhold, illustrasjoner, skript og tidligere lenkemål er identiske. Samlet HTML-størrelse gikk fra 16 524 til 10 905 byte før komprimering, uten stilarket.
+- Chromium ved 320, 390, 901 og 1440 px. På de tre endrede sidene økte antall navigasjonslenker på minst 44 px i høyden fra 4, 3, 2 og 2 til 12 av 12. Hele serien besto med 24 av 24 per bredde, hopp til hovedinnhold med tastatur, videre navigasjon, ingen vannrett overflyt og ingen axe-utslag. Fysisk mobil ikke testet.
+- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av del 4–6.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
