@@ -114,7 +114,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-project-vend.html, ki-kompilator.html og ki-bryllup.html bruker nå assets/ki-serie.css, med hoppelenke, navngitte menyer og synlig fokus. Hovedinnhold, illustrasjoner, skript og tidligere lenkemål er identiske. Samlet HTML-størrelse gikk fra 16 524 til 10 905 byte før komprimering, uten stilarket.
 - Chromium ved 320, 390, 901 og 1440 px. På de tre endrede sidene økte antall navigasjonslenker på minst 44 px i høyden fra 4, 3, 2 og 2 til 12 av 12. Hele serien besto med 24 av 24 per bredde, hopp til hovedinnhold med tastatur, videre navigasjon, ingen vannrett overflyt og ingen axe-utslag. Fysisk mobil ikke testet.
-- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av del 4–6.
+- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. PR #21 integrert i main (0a0ad07). Begge bygg besto før og etter fletting. Alle tre endrede sider, stilarket, index.html og ki-uten-avknapp.html ga HTTP 200 med identiske filer på www.ians.no. Direktelenken er bevart. 23/23 driftskontroller besto.
+
+### 02.01.2027 • Deling av KI-serien og norsk beskrivelse
+
+- ki-agenter.html og de seks reportasjene fikk Open Graph-tittel, beskrivelse, nettadresse, språk, type og eksisterende IANS-bilde. ai-infrastruktur.html fikk norsk beskrivelse for søk og deling. Uendret innhold etter head.
+- 51 adresser i sitemap.xml har unike titler. Antallet med både og:title og og:description økte fra 44 til 51. Dupliserte beskrivelser gikk fra ett par til null. Blant alle 136 HTML-filer gjenstår to tittelpar under tools/onedrive-organizer og 25 filer uten beskrivelse. Vurder formål og synlighet før endring.
+- Chromium ved 320, 390 og 1440 px bekreftet metadata for åtte sider og språkbytte begge veier med #kraft på infrastruktursiden. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. Eksterne delingstjenesters visning er ikke testet. Avventer publisering av metadata.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
