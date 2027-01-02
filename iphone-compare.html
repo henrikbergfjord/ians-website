@@ -762,7 +762,13 @@ footer{
  .compare-button{width:100%}
 }
 </style>
-<meta content="https://www.ians.no/images/ians-social-1200x630.png" property="og:image"/><link href="/assets/css/site-content-quality.css?v=20261016b" rel="stylesheet"/></head>
+<meta content="https://www.ians.no/images/ians-social-1200x630.png" property="og:image"/><link href="/assets/css/site-content-quality.css?v=20261016b" rel="stylesheet"/><style>
+.timeline-wrap:focus-visible, .tablebox:focus-visible {
+  outline: 3px solid #51cbff;
+  outline-offset: 3px;
+}
+</style>
+</head>
 <body>
 <header class="wrap top">
 <a class="brand" href="/teknisk.html">IANS TEKNISK</a>
@@ -783,7 +789,7 @@ footer{
 <a class="hero-btn" href="#how-far">🚀 14 Pro → 18 Pro</a>
 </div>
 </section>
-<section aria-label="iPhone Pro timeline" class="timeline-wrap">
+<section aria-label="iPhone Pro timeline" class="timeline-wrap" tabindex="0">
 <div class="timeline">
 <div class="timeline-item" data-model="14">
 <div class="dot"></div>
@@ -982,9 +988,9 @@ footer{
 <div class="eyebrow">SHOW ALL 5</div>
 <h2>What actually changed?</h2>
 </div>
-<p>Choose a category above. On smaller screens, swipe the table horizontally.</p>
+<p>Choose a category above. Swipe sideways or focus the table and use the left and right arrow keys.</p>
 </div>
-<div class="tablebox">
+<div class="tablebox" role="region" aria-label="iPhone Pro comparison table" tabindex="0">
 <table>
 <thead>
 <tr>

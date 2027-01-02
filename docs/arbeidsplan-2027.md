@@ -166,6 +166,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - La til alternativ tekst for bildevalget i middagsplanleggeren. Lokal forhåndsvisning og tømming med syntetisk bilde besto ved alle tre bredder uten opplasting. Forsider, analysepolicy, 2179 lokale referanser, bygg og ti tester besto. PR #28 integrert i main (56c8f92). Begge bygg besto før og etter fletting. Seks endrede sider, forsiden, Copilot og KI-reportasjen ga HTTP 200 med byteidentisk innhold på www.ians.no, også via mappeadressene. 23/23 driftskontroller besto.
 - Etter endring på alle 136 lokalt var det fortsatt 147 av 147 dekodede bildeforekomster, ingen manglende alt-attributter i startvisningen og ingen vannrett sideoverflyt ved 390 og 1440 px. Automatiske axe-funn gikk fra 39 via 15 til 10 sider. Følg opp kontrast og tastatur på ios-27, iphone-compare, fire SameieNett-forklaringer, to Money Planner- og to OneDrive-sider. Ikke testet på fysisk mobil eller med innlogging.
 
+### 02.01.2027 • Tastatur i SameieNett og iPhone-sammenligningen
+
+- Fire forklaringssider i SameieNett har fått statuspanel med inaktiv lukket tilstand, større lukkeknapp, rulling ved lav skjermhøyde og fokusretur. På distribusjonssiden fikk fire svitsjer egne knapper adskilt fra de 32 portene. Tidslinjen og tabellen på iphone-compare.html kan fokuseres og rulles med piltast.
+- Chromium ved 320 × 480, 390 × 844 og 1440 × 844. 147 av 147 tastaturtester av åpning, lukking og fokusretur besto, i tillegg til seks museklikkprøver og piltast ved overflyt. Axe WCAG 2.0/2.1 A og AA på de fem sidene ved 390 px gikk fra fem sider med utslag til null. Heller ingen utslag ved de andre breddene eller i testede åpne paneler. Forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av tastaturrettelsene.
+- Fem sider med kontrastfunn fra gjennomgangen gjenstår. Ingen fysisk mobil- eller skjermlesertest.
+
 ## Daglig arbeidsmåte
 
 Les status og fersk main først. Før logg på arbeidsgrenen med dato, berørte filer, utførte kontroller og status. Skill testet lokalt, integrert og bekreftet på nett. Hold igjen nye produksjonsbygg ved kø. Ikke overskriv parallelle endringer. Bruk alltid siste felles grunnlag. Ingen endringer i tilgang, innlogging, driftshemmeligheter eller utgifter. Ved blokkering velges neste uavhengige oppgave.
