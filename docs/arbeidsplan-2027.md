@@ -110,6 +110,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - checks/check-live.py utvidet fra 22 til 23 kontroller med sammenligning av publisert XML mot lokal fil, unike adresser og dekning av serien. Sjekker også kanoniske adresser og indekseringsdirektiver for de sju sidene. Lokale negative tester avviste gammel XML, ugyldig XML, duplikater, manglende adresser, feil canonical, noindex, none og HTTP 401 for offentlige artikler.
 - Begge forsider, analysepolicy, 2155 referanser, 78 skript og ni publiseringstester besto. Nettstedskartet samsvarte med lokal pakke. PR #17 flettet til main 1285914. Begge produksjonsbygg (#53219064312 og #53219064329) besto. På ians.no og www.ians.no var sitemap.xml byteidentisk med testversjonen med HTTP 200. 23/23 i check-live.py besto. Faktisk indeksering hos søkemotorer er ikke målt.
 
+### 02.01.2027 • Felles navigasjon i hele serien om KI-agenter
+
+- ki-project-vend.html, ki-kompilator.html og ki-bryllup.html bruker nå assets/ki-serie.css, med hoppelenke, navngitte menyer og synlig fokus. Hovedinnhold, illustrasjoner, skript og tidligere lenkemål er identiske. Samlet HTML-størrelse gikk fra 16 524 til 10 905 byte før komprimering, uten stilarket.
+- Chromium ved 320, 390, 901 og 1440 px. På de tre endrede sidene økte antall navigasjonslenker på minst 44 px i høyden fra 4, 3, 2 og 2 til 12 av 12. Hele serien besto med 24 av 24 per bredde, hopp til hovedinnhold med tastatur, videre navigasjon, ingen vannrett overflyt og ingen axe-utslag. Fysisk mobil ikke testet.
+- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av del 4–6.
+
 ## 22.–29. januar • Utrulling og etterkontroll
 
 - [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
