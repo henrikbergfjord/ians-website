@@ -154,7 +154,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
-- [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
+- [x] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
 - [x] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
 - [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
 
@@ -171,6 +171,11 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Fire forklaringssider i SameieNett har fått statuspanel med inaktiv lukket tilstand, større lukkeknapp, rulling ved lav skjermhøyde og fokusretur. På distribusjonssiden fikk fire svitsjer egne knapper adskilt fra de 32 portene. Tidslinjen og tabellen på iphone-compare.html kan fokuseres og rulles med piltast.
 - Chromium ved 320 × 480, 390 × 844 og 1440 × 844. 147 av 147 tastaturtester av åpning, lukking og fokusretur besto, i tillegg til seks museklikkprøver og piltast ved overflyt. Axe WCAG 2.0/2.1 A og AA på de fem sidene ved 390 px gikk fra fem sider med utslag til null. Heller ingen utslag ved de andre breddene eller i testede åpne paneler. Forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. PR #29 integrert i main (57313a0). Begge bygg besto før og etter fletting. De fem endrede sidene, forsiden, Copilot og KI-reportasjen ga HTTP 200 med byteidentisk innhold på www.ians.no. 23/23 driftskontroller besto.
 - Fem sider med kontrastfunn fra gjennomgangen gjenstår. Ingen fysisk mobil- eller skjermlesertest.
+
+### 02.01.2027 • Kontrast og samlet etterkontroll
+
+- Seks fargeverdier i ios-27.html, Money Planner (report.html og assets/css/styles.css) og OneDrive (command-center-v31.css og styles.css). De 14 kontrastutslagene ved 390 px er borte. Kontrast for hvit tekst på den blå kartleggingsknappen gikk fra 3,72 til 5,57 mot 1. Ingen skript, tilgang eller lagring endret.
+- Alle fem berørte sider besto axe og breddekontroll ved 320, 390 og 1440 px. Ny lokal Chromium-kontroll av 136 HTML-filer ved 390 × 844 med axe WCAG 2.0/2.1 A og AA ga ingen automatiske utslag. Som i grunnmålingen holdes tre videresendinger utenfor sammenligningen av 133 sider. Begge forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av kontrastendringene.
 
 ## Daglig arbeidsmåte
 
