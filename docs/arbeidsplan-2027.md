@@ -150,13 +150,20 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-agenter.html#kilder samler seks hovedkilder med dato og lenke til hver reportasjes kildedel. Alle seks har fått et relatert lesetips og retur til listen. Ingen endring i forsiden eller artiklenes brødtekst.
 - Kontrollert første innsendingsdato på arXiv for Smallville og Project Sid, publiseringsdato hos Science Advances, Anthropic (to) og OpenAI. Reuters-direktelenken kunne ikke åpnes i søkeverktøyet. Beholdt den og lagt til kontrollert gjengivelse hos MarketScreener datert 24.12.2026.
-- Chromium ved 320, 390 og 1440 px. 18/18 tastaturrunder med samsvar i dato og kildeadresse, ingen vannrett overflyt eller axe-funn på de sju sidene. Forsider, analysepolicy, 2194 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av kildelisten.
+- Chromium ved 320, 390 og 1440 px. 18/18 tastaturrunder med samsvar i dato og kildeadresse, ingen vannrett overflyt eller axe-funn på de sju sidene. Forsider, analysepolicy, 2194 lokale referanser, bygg og ni sikkerhetstester besto. PR #27 integrert i main (35cc94b). Begge bygg besto før og etter fletting. Alle sju endrede sider, index.html og copilot.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
 - [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
 - [ ] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
 - [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
+
+### 02.01.2027 • Etterkontroll av publiseringslisten
+
+- Før endring var alle 136 adresser på nett som forventet. HTTP 200 gikk fra 120 til 128, HTTP 404 fra 8 til 0 og HTTP 401 var uendret på 8. Alle åtte tidligere manglende sider var med i KI-serien eller Copilot.
+- Lokal Chromium ved 390 og 1440 px viste ingen vannrett sideoverflyt på 136 sider. Alle 147 lokale bildeforekomster med kilde kunne dekodes. Axe ved 390 px med WCAG 2.0/2.1 A og AA, samme tre videresendinger unntatt som i desember, viste utslag på 15 sider mot opprinnelig 39.
+- Fjernet 15 innganger til det private konseptet fra dk, fi, is, se og tl samt tilhørende lenkeskript. Beholdt alle andre lenkemål, klokke, språkvelger og separat løsning. Ingen endring av tilgang. Fem språkforsider gikk fra fem sider med navneavvik til null ved hver av 320, 390 og 1440 px.
+- La til alternativ tekst for bildevalget i middagsplanleggeren. Lokal forhåndsvisning og tømming med syntetisk bilde besto ved alle tre bredder uten opplasting. Forsider, analysepolicy, 2179 lokale referanser, bygg og ti tester besto. Avventer publisering og ny måling.
 
 ## Daglig arbeidsmåte
 
