@@ -155,7 +155,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 ## 22.–29. januar • Utrulling og etterkontroll
 
 - [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
-- [ ] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
+- [x] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
 - [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
 
 ### 02.01.2027 • Etterkontroll av publiseringslisten
@@ -163,7 +163,14 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Før endring var alle 136 adresser på nett som forventet. HTTP 200 gikk fra 120 til 128, HTTP 404 fra 8 til 0 og HTTP 401 var uendret på 8. Alle åtte tidligere manglende sider var med i KI-serien eller Copilot.
 - Lokal Chromium ved 390 og 1440 px viste ingen vannrett sideoverflyt på 136 sider. Alle 147 lokale bildeforekomster med kilde kunne dekodes. Axe ved 390 px med WCAG 2.0/2.1 A og AA, samme tre videresendinger unntatt som i desember, viste utslag på 15 sider mot opprinnelig 39.
 - Fjernet 15 innganger til det private konseptet fra dk, fi, is, se og tl samt tilhørende lenkeskript. Beholdt alle andre lenkemål, klokke, språkvelger og separat løsning. Ingen endring av tilgang. Fem språkforsider gikk fra fem sider med navneavvik til null ved hver av 320, 390 og 1440 px.
-- La til alternativ tekst for bildevalget i middagsplanleggeren. Lokal forhåndsvisning og tømming med syntetisk bilde besto ved alle tre bredder uten opplasting. Forsider, analysepolicy, 2179 lokale referanser, bygg og ti tester besto. Avventer publisering og ny måling.
+- La til alternativ tekst for bildevalget i middagsplanleggeren. Lokal forhåndsvisning og tømming med syntetisk bilde besto ved alle tre bredder uten opplasting. Forsider, analysepolicy, 2179 lokale referanser, bygg og ti tester besto. PR #28 integrert i main (56c8f92). Begge bygg besto før og etter fletting. Seks endrede sider, forsiden, Copilot og KI-reportasjen ga HTTP 200 med byteidentisk innhold på www.ians.no, også via mappeadressene. 23/23 driftskontroller besto.
+- Etter endring på alle 136 lokalt var det fortsatt 147 av 147 dekodede bildeforekomster, ingen manglende alt-attributter i startvisningen og ingen vannrett sideoverflyt ved 390 og 1440 px. Automatiske axe-funn gikk fra 39 via 15 til 10 sider. Følg opp kontrast og tastatur på ios-27, iphone-compare, fire SameieNett-forklaringer, to Money Planner- og to OneDrive-sider. Ikke testet på fysisk mobil eller med innlogging.
+
+### 02.01.2027 • Tastatur i SameieNett og iPhone-sammenligningen
+
+- Fire forklaringssider i SameieNett har fått statuspanel med inaktiv lukket tilstand, større lukkeknapp, rulling ved lav skjermhøyde og fokusretur. På distribusjonssiden fikk fire svitsjer egne knapper adskilt fra de 32 portene. Tidslinjen og tabellen på iphone-compare.html kan fokuseres og rulles med piltast.
+- Chromium ved 320 × 480, 390 × 844 og 1440 × 844. 147 av 147 tastaturtester av åpning, lukking og fokusretur besto, i tillegg til seks museklikkprøver og piltast ved overflyt. Axe WCAG 2.0/2.1 A og AA på de fem sidene ved 390 px gikk fra fem sider med utslag til null. Heller ingen utslag ved de andre breddene eller i testede åpne paneler. Forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av tastaturrettelsene.
+- Fem sider med kontrastfunn fra gjennomgangen gjenstår. Ingen fysisk mobil- eller skjermlesertest.
 
 ## Daglig arbeidsmåte
 

@@ -1351,7 +1351,7 @@
             border-color: rgba(114, 230, 255, .45);
         }
 
-        [data-device].is-selected {
+        [data-device].is-selected, [data-port].is-selected {
             box-shadow:
                 0 0 0 1px rgba(114, 230, 255, .55),
                 0 0 32px rgba(92, 211, 255, .20),
@@ -1378,6 +1378,20 @@
             opacity: 0;
             pointer-events: none;
             transition: .22s ease;
+        }
+
+        #deviceInspector {
+            max-height: calc(100vh - 48px);
+            max-height: calc(100dvh - 48px);
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            overflow-wrap: anywhere;
+        }
+
+        #inspectorClose { width: 44px; height: 44px; }
+        #inspectorClose:focus-visible, [data-device]:focus-visible, [data-port]:focus-visible {
+            outline: 3px solid #85ebff;
+            outline-offset: 3px;
         }
 
         .device-inspector.is-open {
@@ -1711,7 +1725,7 @@
          INTERACTIVE DEVICE INSPECTOR
          Example/demo data – not live production telemetry.
          ========================================================= -->
-<aside aria-hidden="true" aria-live="polite" class="device-inspector" id="deviceInspector">
+<aside inert aria-labelledby="inspectorTitle" aria-hidden="true" aria-live="polite" class="device-inspector" id="deviceInspector">
 <div class="inspector-head">
 <div>
 <div class="inspector-kicker" id="inspectorType">
@@ -1771,8 +1785,20 @@
             const desc = document.getElementById("inspectorDesc");
             const close = document.getElementById("inspectorClose");
 
+            let trigger = null;
+
+            function selectTrigger(element) {
+                if (trigger) {
+                    trigger.classList.remove("is-selected");
+                    trigger.setAttribute("aria-expanded", "false");
+                }
+                trigger = element;
+                trigger.setAttribute("aria-expanded", "true");
+            }
+
             function openInspector(element) {
-                document.querySelectorAll("[data-device].is-selected")
+                selectTrigger(element);
+                document.querySelectorAll("[data-device].is-selected, [data-port].is-selected")
                     .forEach((item) => item.classList.remove("is-selected"));
 
                 element.classList.add("is-selected");
@@ -1788,21 +1814,37 @@
                     element.dataset.desc ||
                     "Eksempeldata for å illustrere hvordan komponenten kan presenteres i SameieNett.";
 
+                showPanel();
+            }
+
+            function showPanel() {
+                inspector.inert = false;
+                inspector.scrollTop = 0;
                 inspector.classList.add("is-open");
                 inspector.setAttribute("aria-hidden", "false");
+                close.focus({ preventScroll: true });
             }
 
             function closeInspector() {
+                if (!trigger) return;
+                trigger.setAttribute("aria-expanded", "false");
+                if (inspector.contains(document.activeElement) || document.activeElement === document.body) {
+                    trigger.focus();
+                }
+                trigger = null;
+                inspector.inert = true;
                 inspector.classList.remove("is-open");
                 inspector.setAttribute("aria-hidden", "true");
 
-                document.querySelectorAll("[data-device].is-selected")
+                document.querySelectorAll("[data-device].is-selected, [data-port].is-selected")
                     .forEach((item) => item.classList.remove("is-selected"));
             }
 
             document.querySelectorAll("[data-device]").forEach((element) => {
                 element.setAttribute("tabindex", "0");
                 element.setAttribute("role", "button");
+                element.setAttribute("aria-controls", inspector.id);
+                element.setAttribute("aria-expanded", "false");
 
                 element.addEventListener("click", () => {
                     openInspector(element);
