@@ -138,7 +138,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 ### 02.01.2027 • Verktøy og prosjekter
 
 - Etter kontrollene i PR #22–24 er siste del av punktet utført. Begge språk har nå to grupper med egne snarveier i stedet for én liste. Seks verktøy og tretten prosjekter beholder alle opprinnelige lenkemål og inngangen #prosjekter.
-- Lokal Chromium ved 320, 390 og 1440 px på begge språk. Alle 12 snarveier flyttet tastaturfokus til overskriften og Tab videre til første kort. Ingen vannrett overflyt eller automatiske axe-funn. Forsider, analysepolicy, 2171 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av prosjektoversikten.
+- Lokal Chromium ved 320, 390 og 1440 px på begge språk. Alle 12 snarveier flyttet tastaturfokus til overskriften og Tab videre til første kort. Ingen vannrett overflyt eller automatiske axe-funn. Forsider, analysepolicy, 2171 lokale referanser, bygg og ni sikkerhetstester besto. PR #25 integrert i main (fc4ef48). Begge bygg besto før og etter fletting. Begge prosjektoversikter, begge forsider, copilot.html og ki-bryllup.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
