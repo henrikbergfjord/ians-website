@@ -95,7 +95,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - sameie-aarshjul/index.html fikk ni eksplisitte etikettkoblinger og lysere tekst for tomme perioder. Skript uendret. Ingen innsending, innlogging eller bruk av lagrede data.
 - Lokal Chromium ved 320, 390 og 1440 px. Per bredde gikk axe fra 12 til 0 utslag for heldag og 14 til 0 med klokkeslett. Alle ni etiketter fokuserte riktig felt. Vis/skjul for tid og varsling besto. Begge forsider beholdt bryllupslenken, synlig skrivebordsmeny og mobilmeny med Enter, Escape og fokusretur.
-- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto. Avslutter punktet for registrerte skjemafunn, Academy og menyer. Dynamiske vedlikeholdsfelt med data og fysisk mobil er ikke testet. Avventer publisering av årshjulet.
+- Forsidenavigasjon, analysepolicy, 2161 referanser, bygg og ni sikkerhetstester besto. Avslutter punktet for registrerte skjemafunn, Academy og menyer. Dynamiske vedlikeholdsfelt med data og fysisk mobil er ikke testet. PR #20 integrert i main (de7eaaa). Begge bygg besto før og etter fletting. 23/23 driftskontroller besto. Både mappe og index.html ga HTTP 401 som forventet uten innlogging. Publisert innhold bak innlogging er ikke kontrollert visuelt.
 
 ## 15.–21. januar • Innhold og søk
 
