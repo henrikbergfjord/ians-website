@@ -128,6 +128,13 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - 136 HTML-filer kontrollert. To par like titler før, ingen etter. Seks identiske beskrivelser er nå unike. Antall filer uten beskrivelse gikk fra 25 til 24. Tekniske og skjermede sider vurderes separat.
 - Lokal Chromium ved 320, 390 og 1440 px. Åtte unike titler og 18 av 18 tastaturtester til riktig arbeidsadresse med fokusparameter. Ingen vannrett overflyt på de sju inngangssidene. Eksterne skriptfiler blokkert i testen. Ingen innlogging eller arbeid med OneDrive-data. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. PR #23 integrert i main (47d4d9f). Begge bygg besto før og etter fletting. Alle åtte endrede sider, index.html, copilot.html og ki-bryllup.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
+### 02.01.2027 • Språkvalg og diagram på mobil
+
+- Vurderte 24 sider uten beskrivelse. 21 har noindex, de øvrige er diagnostikk, nullstilling og videresending. Lot alle stå uten nye metadata og innganger.
+- plattformen.html på norsk og engelsk har språkknapper med navn som starter med synlig kode. Diagrammet følger leseretningen nedover på smalere skjermer og kan fokuseres med tastatur. På begge teknologi-med-ansvar.html er introduksjonen navngitt med sidens overskrift. Den engelske siden har fått norsk navn på språklenken til norsk.
+- Lokal Chromium ved 320, 390, 768, 1101 og 1440 px. 20 av 20 språkbytter med Enter besto, inkludert #kraft på plattformsidene. Ved 390 px gikk diagrammets horisontale overflyt fra 360 px på norsk og 367 px på engelsk til null. EN-knappen gikk fra 35 × 30 til 44 × 44 px. Ingen axe-utslag på de fire sidene ved 390 og 1440 px. Ingen fysisk mobiltest.
+- Forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av språkvalg og diagram.
+
 ## 22.–29. januar • Utrulling og etterkontroll
 
 - [ ] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
