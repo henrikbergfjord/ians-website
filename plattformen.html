@@ -72,7 +72,9 @@
         font-size: 0.9rem;
       }
 
-      .lang button {
+      .navlinks .lang button {
+        min-width: 44px;
+        min-height: 44px;
         background: none;
         border: 0;
         color: var(--m);
@@ -338,6 +340,28 @@
 
       .arrow {
         color: var(--c);
+      }
+
+      .flow:focus-visible, .lang button:focus-visible {
+        outline: 3px solid #ffda84;
+        outline-offset: 3px;
+      }
+
+      @media (max-width: 1100px) {
+        .flow {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 4px;
+          text-align: center;
+        }
+        .flow .node {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+        .flow .arrow {
+          justify-self: center;
+          line-height: 1.2;
+          transform: rotate(90deg);
+        }
       }
 
       .split {
@@ -958,8 +982,8 @@
 <a href="#kraft">Kraft</a>
 <a href="#ai-infrastruktur">Infrastruktur</a><a href="#kilder">Kilder</a>
 <span class="lang">
-<button aria-label="Norsk" class="active" id="no">NO</button>
-<button aria-label="English" id="en">EN</button>
+<button aria-label="NO – Norsk" lang="nb" class="active" id="no">NO</button>
+<button aria-label="EN – English" lang="en" id="en">EN</button>
 </span>
 </nav>
 </header>
@@ -1262,15 +1286,15 @@
             IANS is also a practical laboratory. We combine classic web
             development with backend, APIs, identity, AI and cloud.
           </p>
-<div class="flow">
+<div class="flow" role="region" aria-label="Fra idé til plattform" tabindex="0">
 <div class="node">Idé</div>
-<div class="arrow">→</div>
+<div class="arrow" aria-hidden="true">→</div>
 <div class="node">HTML · CSS · JS</div>
-<div class="arrow">→</div>
+<div class="arrow" aria-hidden="true">→</div>
 <div class="node">Frontend</div>
-<div class="arrow">→</div>
+<div class="arrow" aria-hidden="true">→</div>
 <div class="node">API · Backend</div>
-<div class="arrow">→</div>
+<div class="arrow" aria-hidden="true">→</div>
 <div class="node">Azure · GitHub · CI/CD · MFA</div>
 </div>
 <div class="split">
