@@ -114,7 +114,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-project-vend.html, ki-kompilator.html og ki-bryllup.html bruker nå assets/ki-serie.css, med hoppelenke, navngitte menyer og synlig fokus. Hovedinnhold, illustrasjoner, skript og tidligere lenkemål er identiske. Samlet HTML-størrelse gikk fra 16 524 til 10 905 byte før komprimering, uten stilarket.
 - Chromium ved 320, 390, 901 og 1440 px. På de tre endrede sidene økte antall navigasjonslenker på minst 44 px i høyden fra 4, 3, 2 og 2 til 12 av 12. Hele serien besto med 24 av 24 per bredde, hopp til hovedinnhold med tastatur, videre navigasjon, ingen vannrett overflyt og ingen axe-utslag. Fysisk mobil ikke testet.
-- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av del 4–6.
+- Begge forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. PR #21 integrert i main (0a0ad07). Begge bygg besto før og etter fletting. Alle tre endrede sider, stilarket, index.html og ki-uten-avknapp.html ga HTTP 200 med identiske filer på www.ians.no. Direktelenken er bevart. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
