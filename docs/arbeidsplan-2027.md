@@ -133,7 +133,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - Vurderte 24 sider uten beskrivelse. 21 har noindex, de øvrige er diagnostikk, nullstilling og videresending. Lot alle stå uten nye metadata og innganger.
 - plattformen.html på norsk og engelsk har språkknapper med navn som starter med synlig kode. Diagrammet følger leseretningen nedover på smalere skjermer og kan fokuseres med tastatur. På begge teknologi-med-ansvar.html er introduksjonen navngitt med sidens overskrift. Den engelske siden har fått norsk navn på språklenken til norsk.
 - Lokal Chromium ved 320, 390, 768, 1101 og 1440 px. 20 av 20 språkbytter med Enter besto, inkludert #kraft på plattformsidene. Ved 390 px gikk diagrammets horisontale overflyt fra 360 px på norsk og 367 px på engelsk til null. EN-knappen gikk fra 35 × 30 til 44 × 44 px. Ingen axe-utslag på de fire sidene ved 390 og 1440 px. Ingen fysisk mobiltest.
-- Forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av språkvalg og diagram.
+- Forsider, analysepolicy, 2167 lokale referanser, bygg og ni sikkerhetstester besto. PR #24 integrert i main (4a58354). Begge bygg besto før og etter fletting. Fire endrede sider, index.html, copilot.html og ki-bryllup.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
