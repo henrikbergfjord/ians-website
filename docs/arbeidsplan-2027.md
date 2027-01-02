@@ -150,7 +150,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-agenter.html#kilder samler seks hovedkilder med dato og lenke til hver reportasjes kildedel. Alle seks har fått et relatert lesetips og retur til listen. Ingen endring i forsiden eller artiklenes brødtekst.
 - Kontrollert første innsendingsdato på arXiv for Smallville og Project Sid, publiseringsdato hos Science Advances, Anthropic (to) og OpenAI. Reuters-direktelenken kunne ikke åpnes i søkeverktøyet. Beholdt den og lagt til kontrollert gjengivelse hos MarketScreener datert 24.12.2026.
-- Chromium ved 320, 390 og 1440 px. 18/18 tastaturrunder med samsvar i dato og kildeadresse, ingen vannrett overflyt eller axe-funn på de sju sidene. Forsider, analysepolicy, 2194 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av kildelisten.
+- Chromium ved 320, 390 og 1440 px. 18/18 tastaturrunder med samsvar i dato og kildeadresse, ingen vannrett overflyt eller axe-funn på de sju sidene. Forsider, analysepolicy, 2194 lokale referanser, bygg og ni sikkerhetstester besto. PR #27 integrert i main (35cc94b). Begge bygg besto før og etter fletting. Alle sju endrede sider, index.html og copilot.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
