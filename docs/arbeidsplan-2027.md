@@ -156,7 +156,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - [x] Utvid testede komponenter gruppevis og følg opp uferdige punkter.
 - [x] Gjenta HTTP-, bilde-, mobil- og tilgjengelighetskontroll av oppdatert publiseringsliste. Sammenlign med utgangspunktet på 136 sider, 8 manglende adresser og 39 sider med automatiske utslag.
-- [ ] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
+- [x] Lever sluttstatus med resultater, åpne punkter og anbefalt neste runde.
 
 ### 02.01.2027 • Etterkontroll av publiseringslisten
 
@@ -175,7 +175,30 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 ### 02.01.2027 • Kontrast og samlet etterkontroll
 
 - Seks fargeverdier i ios-27.html, Money Planner (report.html og assets/css/styles.css) og OneDrive (command-center-v31.css og styles.css). De 14 kontrastutslagene ved 390 px er borte. Kontrast for hvit tekst på den blå kartleggingsknappen gikk fra 3,72 til 5,57 mot 1. Ingen skript, tilgang eller lagring endret.
-- Alle fem berørte sider besto axe og breddekontroll ved 320, 390 og 1440 px. Ny lokal Chromium-kontroll av 136 HTML-filer ved 390 × 844 med axe WCAG 2.0/2.1 A og AA ga ingen automatiske utslag. Som i grunnmålingen holdes tre videresendinger utenfor sammenligningen av 133 sider. Begge forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av kontrastendringene.
+- Alle fem berørte sider besto axe og breddekontroll ved 320, 390 og 1440 px. Ny lokal Chromium-kontroll av 136 HTML-filer ved 390 × 844 med axe WCAG 2.0/2.1 A og AA ga ingen automatiske utslag. Som i grunnmålingen holdes tre videresendinger utenfor sammenligningen av 133 sider. Begge forsider, analysepolicy, 2179 lokale referanser, bygg og ni sikkerhetstester besto. PR #30 flettet til main (60fa21d). Begge bygg besto før og etter fletting. Alle 11 kontrollerte filer på www.ians.no var byteidentiske med testversjonen. 23 av 23 driftskontroller besto.
+
+## Sluttrapport 2. januar 2027
+
+Alle 21 planpunkter er utført. Publisert versjon er 60fa21d. Sluttlogg lagret på arbeidsgrenen uten nytt produksjonsbygg.
+
+| Kontroll | Før | Etter |
+|---|---:|---:|
+| HTTP 200 av 136 adresser | 120 | 128 |
+| HTTP 404 | 8 | 0 |
+| Forventet HTTP 401 | 8 | 8 |
+| Sider med automatiske tilgjengelighetsfunn av 133 | 39 | 0 |
+| Norske forsidebilder før rulling på mobil | 6,34 MB | 1,40 MB |
+| Om meg på mobil, begge språk | 12,49 MB | 1,15 MB |
+
+Alle 128 offentlige HTML-svar samsvarte med lokale filer etter fjerning av ytre blanktegn. Samme åtte adresser krevde innlogging. KI-reportasjens direktelenke og Copilot er bekreftet. Bildemålene er lokale filer lastet etter 900 ms ved 390 × 844, uten eksterne tjenester. Målingen for Om meg er fra PR #13. Den norske forsiden ble målt på nytt etter siste endringer.
+
+Arbeidet omfatter lettere bilder, tydeligere navigasjon, språkvalg, tastaturbetjening, skjemaetiketter og kontrast. KI-serien har seks daterte hovedkilder og lesetips. Verktøy og prosjekter har separate innganger. Private snarveier er tatt ut av fem språkforsider.
+
+### Åpne punkter og anbefalt oppfølging
+
+- Automatiske tester dekker ikke alle brukssituasjoner. Prioriter fysisk mobil, VoiceOver og NVDA i menyer, skjemaer og paneler. Test innloggede arbeidsflyter med egne testdata før videre endringer.
+- Kontroller Reuters-direktelenken på nytt ved neste kilderevisjon. Gjengivelsen hos MarketScreener er verifisert.
+- Gjenta driftskontrollen og de samme bildemålingene etter større publiseringer. Behold originaler og tilgangsgrenser.
 
 ## Daglig arbeidsmåte
 
