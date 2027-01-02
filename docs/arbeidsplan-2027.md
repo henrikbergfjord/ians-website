@@ -102,7 +102,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 - [ ] Samle kildelenker, datoer og relaterte artikler i KI-serien. Bekreft kildene før innhold endres.
 - [x] Oppdater nettstedskartet med bekreftede offentlige artikler. Behold noindex og eksisterende tilgangsvalg.
 - [x] Kontroller språkbytte, brutte lenker, metadata og duplikate titler. Skill verktøy fra prosjekter.
-- [ ] Vurder de 36 adressene uten målt vei fra forsiden. Ikke eksponer tekniske eller interne sider.
+- [x] Vurder de 36 adressene uten målt vei fra forsiden. Ikke eksponer tekniske eller interne sider.
 
 ### 02.01.2027 • Nettstedskart for KI-serien
 
@@ -139,6 +139,12 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - Etter kontrollene i PR #22–24 er siste del av punktet utført. Begge språk har nå to grupper med egne snarveier i stedet for én liste. Seks verktøy og tretten prosjekter beholder alle opprinnelige lenkemål og inngangen #prosjekter.
 - Lokal Chromium ved 320, 390 og 1440 px på begge språk. Alle 12 snarveier flyttet tastaturfokus til overskriften og Tab videre til første kort. Ingen vannrett overflyt eller automatiske axe-funn. Forsider, analysepolicy, 2171 lokale referanser, bygg og ni sikkerhetstester besto. PR #25 integrert i main (fc4ef48). Begge bygg besto før og etter fletting. Begge prosjektoversikter, begge forsider, copilot.html og ki-bryllup.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
+
+### 02.01.2027 • Veier fra forsiden
+
+- Vurdert alle 36 fra sideregisteret 30.12. Fire offentlige forklaringssider om SameieNett fikk lenker fra arkitekturavsnittet (0 → 4). Veien går via Prosjekter og norsk SameieNett. Alle fire målsidene ga HTTP 200 før endringen.
+- Ingen nye menyoppføringer for de øvrige 32. Elleve språkvarianter (fem forsider og seks SameieNett) håndteres særskilt ved språkvalg. To omdirigeringer og seks administrasjons-/driftssider trenger ingen ny offentlig inngang. Ett kurs beholder eksisterende tilgangsflyt. Ti OneDrive-sider og to Money Planner-sider tilhører verktøyene. Dette er en klassifisering av utgangspunktet, ikke en ny telling av utilgjengelige sider.
+- Chromium 320, 390 og 1440 px. 12/12 tastaturrunder til forklaring og tilbake til #arkitektur. Minst 44 px lenkehøyde, ingen vannrett overflyt på oversikten eller axe-funn i avsnittet. Forsider, analysepolicy, 2175 lokale referanser, bygg og ni sikkerhetstester besto. Avventer publisering av arkitekturlenkene.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
