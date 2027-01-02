@@ -120,7 +120,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-agenter.html og de seks reportasjene fikk Open Graph-tittel, beskrivelse, nettadresse, språk, type og eksisterende IANS-bilde. ai-infrastruktur.html fikk norsk beskrivelse for søk og deling. Uendret innhold etter head.
 - 51 adresser i sitemap.xml har unike titler. Antallet med både og:title og og:description økte fra 44 til 51. Dupliserte beskrivelser gikk fra ett par til null. Blant alle 136 HTML-filer gjenstår to tittelpar under tools/onedrive-organizer og 25 filer uten beskrivelse. Vurder formål og synlighet før endring.
-- Chromium ved 320, 390 og 1440 px bekreftet metadata for åtte sider og språkbytte begge veier med #kraft på infrastruktursiden. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. Eksterne delingstjenesters visning er ikke testet. Avventer publisering av metadata.
+- Chromium ved 320, 390 og 1440 px bekreftet metadata for åtte sider og språkbytte begge veier med #kraft på infrastruktursiden. Forsider, analysepolicy, 2167 referanser, bygg og ni sikkerhetstester besto. Eksterne delingstjenesters visning er ikke testet. PR #22 integrert i main (3ec6c90). Begge bygg besto før og etter fletting. Åtte endrede sider, engelsk infrastrukturside, delingsbilde og index.html ga HTTP 200 med byteidentiske filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 22.–29. januar • Utrulling og etterkontroll
 
