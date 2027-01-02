@@ -83,7 +83,7 @@ Målet er en rask og oversiktlig inngang til KI, guider og verktøy. Mål etter 
 
 - ki-smallville.html, ki-project-sid.html og ki-sosiale-normer.html deler assets/ki-serie.css via publication.json. Beholdt illustrasjoner og artikkeltekst. La til hoppelenke, navngitte menyer, felles knapper og synlig tastaturfokus.
 - Chromium ved 320, 390 og 1440 px. Antall navigasjonslenker med høyde minst 44 px gikk fra henholdsvis 6, 4 og 3 til 12 av 12 ved alle bredder. Hoppelenke og neste reportasje fungerte, ingen horisontal overflyt eller automatiske axe-utslag. Ingen fysisk mobiltest.
-- Lokal bygging, navigasjon, analysepolicy, 2161 lokale referanser og 9 sikkerhetstester besto. Avventer publisering av navigasjonen.
+- Lokal bygging, navigasjon, analysepolicy, 2161 lokale referanser og 9 sikkerhetstester besto. PR #18 integrert i main (048046e). Begge bygg besto før og etter fletting. Alle tre HTML-filer og stilarket svarte HTTP 200 og var byteidentiske med testede filer på www.ians.no. 23/23 driftskontroller besto.
 
 ## 15.–21. januar • Innhold og søk
 
